@@ -413,5 +413,14 @@
     "color": "#0f766e",
     "href": "/docs/openfront/tutoring",
     "sourceUrl": "https://github.com/openshiporg/openfront-tutoring"
+  },
+  {
+    "id": "venue",
+    "repository": "openfront-venue",
+    "name": "Venue",
+    "description": "Venue rooms, inquiries, promoter deals, ticketing, advance, staffing, insurance and statements.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/venue",
+    "sourceUrl": "https://github.com/openshiporg/openfront-venue"
   }
 ]

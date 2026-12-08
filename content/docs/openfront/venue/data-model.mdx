@@ -1,0 +1,16 @@
+---
+title: "Data model and ownership"
+description: "Understand the records beyond the inherited Concerts template."
+---
+
+The registry is `features/keystone/models/index.ts`. Current Venue records include Room and seating configurations, Event and DateHold, Inquiry, VenueDeal, contacts/promoters, ticket inventory/orders, payment/refund lineage, operations documents and settlement evidence.
+
+| Area | Records visible in current source/screens |
+|---|---|
+| Room inventory | Room, SeatingChart, ChartSection, Seat, SeatInventory, InventoryHold, ProductionHold |
+| Commercial | Inquiry, VenueDeal, Offer, EventArtist, promoter payments and house expenses |
+| Admission | TicketOrder, TicketOrderLine, Ticket, ScanEvent, external ticket batches and guest entries |
+| Production | EventAdvance, ScheduleItem, Document, StaffMember, Shift, InsuranceCertificate |
+| Close | BarSales, MerchSales, Settlement, SettlementLine, ArtistPayment |
+
+Money commonly uses cents and rates use basis points. A room is not a tenant; promoter token access is not staff authority. The model registry and access helpers outrank stale README names/counts.

@@ -1,0 +1,23 @@
+---
+title: "Promoter inquiries"
+description: "Review booking requests from promoters and clients."
+---
+
+Review booking requests from promoters and clients.
+
+**Open:** `/dashboard/platform/inquiries` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the inquiry and confirm contact, date and room.
+2. Review requirements and the existing calendar.
+3. Record the permitted next step in the inquiry workflow.
+4. Move the agreed date toward the room hold/event and venue deal.
+
+## Check the result
+
+An inquiry is not automatically a reserved room. Keep the calendar and commercial acceptance steps explicit.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

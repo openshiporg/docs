@@ -1,0 +1,12 @@
+---
+title: "Customer and promoter storefront"
+description: "Separate ticket purchase from private promoter links."
+---
+
+The public site lists upcoming events and event detail at `/events/[id]`. A customer selects the supported GA quantity or available seats, completes the hold/checkout journey and receives order/ticket proof only after the actual completion result.
+
+Order lookup lives at `/lookup`; customer account routes include sign-up, sign-in, reset and confirmation. `/orders/[id]` is an order view, not permission to read every purchase by ID.
+
+Promoters and rental clients use `/inquire` for an inquiry, `/deals/[token]` for the supported deal acceptance journey and `/advance/[token]` for the advance. Keep token links private and do not confuse them with a staff session.
+
+Source: `app/(storefront)`, `features/storefront`, current ticket and venue-deal mutations.

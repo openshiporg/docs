@@ -1,0 +1,25 @@
+---
+title: "Self-hosting and deployment"
+description: "Deploy Venue using its actual source rather than copied Concerts configuration."
+---
+
+Use the repository's Node engine, PostgreSQL and lockfile. Set `DATABASE_URL` and a private `SESSION_SECRET` through the hosting service. Inspect the current `package.json` before running scripts; Keystone generation/builds can apply committed migrations.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+Back up the target database and uploaded documents before schema releases. Do not copy deployment links or application identities from the inherited Concerts README. Review the current Venue `app/api` handlers and payment adapter for actual webhook/public URL configuration.
+
+## Retain operational evidence
+
+Persist riders, insurance certificates, endorsements, POS reports and other documents with protected downloads. Database backups without their files do not restore a complete settlement or insurance record. Preserve command receipts, payment/refund evidence and statement versions.
+
+## Release verification
+
+Exercise an ordinary ticket purchase, transfer/refund as permitted, door scan, promoter acceptance and staff close on the deployed application. Check scoped staff access rather than using the owner for every task. A connected seller label must be supported by a healthy real connection and current inventory evidence.
+
+Source: `package.json`, `features/keystone`, `features/integrations`, `app/api`, current platform screens.

@@ -1,0 +1,23 @@
+---
+title: "Promo and presale codes"
+description: "Manage ticket-offer access through the supported promotion workflow."
+---
+
+Manage ticket-offer access through the supported promotion workflow.
+
+**Open:** `/dashboard/platform/promo-codes` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the intended code and event eligibility.
+2. Set the supported validity/use restrictions.
+3. Check the current customer checkout behavior.
+4. Review redemption outcomes before changing the offer.
+
+## Check the result
+
+A code definition is not a committed redemption. Do not bypass held/committed/released redemption state with raw counters.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

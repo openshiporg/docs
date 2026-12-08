@@ -1,0 +1,23 @@
+---
+title: "Events"
+description: "Manage each night with the correct room, status and timing."
+---
+
+Manage each night with the correct room, status and timing.
+
+**Open:** `/dashboard/platform/events` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the event and open its detail.
+2. Review room, show time, doors, curfew and age rule.
+3. Use the supported lifecycle action for the current state.
+4. Review pricing, tickets, advance and staffing before opening.
+
+## Check the result
+
+Event detail has Overview, Tickets, Advance, Staffing, Billing, Pricing, Seating, Orders, Expenses and Settlement tabs. “Billing” here means artist billing/offers, not customer invoices.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

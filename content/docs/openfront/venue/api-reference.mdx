@@ -1,0 +1,10 @@
+---
+title: "GraphQL workflow boundaries"
+description: "Use named commands rather than raw status and financial mutations."
+---
+
+The endpoint is `/api/graphql`. Inspect `features/keystone/mutations/operations.ts`, the domain-specific mutation files and each platform action for exact signatures.
+
+Current surfaced operations include `publishSeatingChart`, `eventIssued`, `insuranceCheck` and `staffingCheck`. Event, date-hold, ticket checkout/scan/transfer/refund, venue-deal, advance, shift and settlement transitions use their named command path.
+
+Preserve current-version inputs, stable intent keys, accepted terms hashes, inventory ownership and role checks. A successful transport response is not a paid order, valid insurance or completed admission. For protected documents, use `/api/documents/[id]` with the supported actor boundary; do not publish their storage path to simplify a client.

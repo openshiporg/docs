@@ -1,0 +1,23 @@
+---
+title: "Ticket orders"
+description: "Review complete ticket and money history for a purchase."
+---
+
+Review complete ticket and money history for a purchase.
+
+**Open:** `/dashboard/platform/orders` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the order by its number.
+2. Confirm customer, event, line snapshots and state.
+3. Follow the supported refund/transfer action if needed.
+4. Review the resulting payment and admission state.
+
+## Check the result
+
+A held checkout is not a completed sale. A paid order and admitted ticket represent different stages.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

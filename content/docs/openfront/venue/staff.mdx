@@ -1,0 +1,23 @@
+---
+title: "Staff and hours"
+description: "Maintain active staff, roles, certification evidence and hours export."
+---
+
+Maintain active staff, roles, certification evidence and hours export.
+
+**Open:** `/dashboard/platform/staff` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the staff record and authorized roles.
+2. Record current credential/certification evidence where supported.
+3. Use event Staffing for the actual shift.
+4. Export hours for the intended date/event range.
+
+## Check the result
+
+Hours CSV is not payroll submission or bank payment. Review actual clock evidence before billing an expense to a deal.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

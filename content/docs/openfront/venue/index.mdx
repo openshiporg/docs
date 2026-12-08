@@ -1,0 +1,24 @@
+---
+title: "Openfront Venue"
+description: "Run rooms, promoter dates, ticketing, show operations and settlement."
+---
+
+Openfront Venue is for a venue operator managing rooms and booked nights. It combines room/date holds, promoter inquiries and venue deals with ticket inventory, box office, admission, advance, staffing, insurance and post-show statements.
+
+[Source repository](https://github.com/openshiporg/openfront-venue). Venue is distinct from [Concerts](/docs/openfront/concerts): room operations and promoter rental/co-production terms are first-class workflows here. The inherited README still describes Concerts; use the actual Venue screens and models as the authority.
+
+## Daily work
+
+| Work | Guide |
+|---|---|
+| Book a night | [Inquiries](/docs/openfront/venue/inquiries), [Calendar](/docs/openfront/venue/calendar) |
+| Agree promoter terms | [Venue deals](/docs/openfront/venue/venue-deals) |
+| Prepare the show | [Advance](/docs/openfront/venue/advance), [Staffing](/docs/openfront/venue/staffing), [Insurance](/docs/openfront/venue/insurance) |
+| Sell and admit | [Box office](/docs/openfront/venue/box-office), [Door](/docs/openfront/venue/door) |
+| Close the night | [Bar](/docs/openfront/venue/bar), [Settlements](/docs/openfront/venue/settlements) |
+
+## Lifecycle
+
+Inquiry → room/date hold → accepted deal → published event and ticket issuer → advance, staffing and insurance review → doors and admission → actual expenses/bar results → signed statement and recorded payment.
+
+The architecture is Next.js, Keystone, Prisma and PostgreSQL. One venue business operates its rooms; a promoter contact is not a separate tenant administrator. Public ticket access, promoter-token links and staff capabilities are separate ownership/authority boundaries. Named GraphQL commands enforce status changes and financial evidence.

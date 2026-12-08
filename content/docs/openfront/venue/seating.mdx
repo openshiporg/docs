@@ -1,0 +1,23 @@
+---
+title: "Event seating and production holds"
+description: "Review event-specific availability rather than a static room picture."
+---
+
+Review event-specific availability rather than a static room picture.
+
+**Open:** `/dashboard/platform/events` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the event’s Seating tab.
+2. Review open, held, sold, killed, complimentary and production-held inventory.
+3. Use the authorized inventory/production-hold action from the current workflow.
+4. Confirm resulting availability before offering another seat.
+
+## Check the result
+
+A temporary customer hold is not a sale. Reserved occupancy is protected by the command/database path; a custom UI must not invent seats from aggregate counts.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
