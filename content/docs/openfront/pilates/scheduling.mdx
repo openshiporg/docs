@@ -1,0 +1,23 @@
+---
+title: "Scheduling"
+description: "Operate recurring templates, dated sessions and instructor assignments."
+---
+
+Operate recurring templates, dated sessions and instructor assignments.
+
+**Open:** `/dashboard/platform/scheduling` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the reusable class format and instructor.
+2. Create or maintain the recurring template using the current editor.
+3. Inspect the actual dated class instances, room and capacity.
+4. Review a future roster before making bookings.
+
+## Check the result
+
+A template is not the same record as a dated occurrence. Check the occurrence when changing a single teaching day.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

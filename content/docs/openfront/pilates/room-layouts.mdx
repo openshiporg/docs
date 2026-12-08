@@ -1,0 +1,16 @@
+---
+title: "Rooms and machine maps"
+description: "Rooms have a controlled layout and numbered spots. A spot records apparatus such as reformer, tower, chair, Cadillac, barrel or mat."
+---
+
+Rooms have a controlled layout and numbered spots. A spot records apparatus such as reformer, tower, chair, Cadillac, barrel or mat.
+
+## Daily handling
+
+Use `saveRoomLayout` through the implemented room workflow/API. Keep numbers unique per room and coordinates aligned with the actual layout. Review the customer machine map before accepting bookings.
+
+## Guardrails
+
+Resource allocation settings such as capacity, exclusivity, activity and buffers are protected; existing resources cannot be freely reconfigured by raw model edits. Create a replacement resource and explicitly reassign future services when required.
+
+Source: `features/keystone/models/Room.ts; features/keystone/models/Spot.ts; features/keystone/mutations/rooms.ts`.

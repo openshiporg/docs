@@ -395,5 +395,14 @@
     "color": "#0f766e",
     "href": "/docs/openfront/recycling",
     "sourceUrl": "https://github.com/openshiporg/openfront-recycling"
+  },
+  {
+    "id": "pilates",
+    "repository": "openfront-pilates",
+    "name": "Pilates",
+    "description": "Pilates class schedules, machine spots, credits, memberships, privates, billing and studio operations.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/pilates",
+    "sourceUrl": "https://github.com/openshiporg/openfront-pilates"
   }
 ]

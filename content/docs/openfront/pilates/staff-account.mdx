@@ -1,0 +1,23 @@
+---
+title: "Your staff account"
+description: "Change your own sign-in details safely."
+---
+
+Change your own sign-in details safely.
+
+**Open:** `/dashboard/platform/account` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Your account.
+2. Use the email or password change form for your own login.
+3. Complete the confirmation step if requested.
+4. Confirm you can still access the authorized dashboard.
+
+## Check the result
+
+The confirmation route is separate from changing another person’s role. Never share staff credentials to resolve a permission issue.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

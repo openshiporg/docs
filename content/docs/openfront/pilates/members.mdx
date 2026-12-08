@@ -1,0 +1,23 @@
+---
+title: "Members"
+description: "Find a customer profile and review its activity and status."
+---
+
+Find a customer profile and review its activity and status.
+
+**Open:** `/dashboard/platform/members` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Search by the supported identity fields.
+2. Confirm you selected the right person before opening financial history.
+3. Review memberships, bookings and activity through the provided links.
+4. Use the authorized account-status action when required.
+
+## Check the result
+
+Do not duplicate a member to work around an identity conflict. Use Contact imports or the appropriate account recovery path.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

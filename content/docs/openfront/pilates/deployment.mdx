@@ -1,0 +1,27 @@
+---
+title: "Self-hosting and deployment"
+description: "Deploy the Pilates application without losing credit, payment or evidence history."
+---
+
+Use Node.js 20.9 or later, PostgreSQL and the repository lockfile. Start from the variable names in `env.example`; supply your private `DATABASE_URL` and fresh application secrets through the host.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+Inspect `package.json`: development/build commands build Keystone and may apply committed migrations. Confirm the database target and back it up before a release. Migration generation belongs in an isolated development database.
+
+## Payments
+
+The source supports configured Stripe processing and staff-recorded terminal, cash and bank-transfer evidence. Stripe webhooks arrive at `/api/payment-webhooks/pp_stripe`. Review Payment providers and the adapter configuration before enabling online purchases. Keep server secrets out of the browser and repository.
+
+## Retention and recovery
+
+Back up PostgreSQL and any configured upload storage. Preserve credit entries, billing attempts, payment events and staff intent records; these are recovery evidence, not disposable caches. A failed browser response must be reconciled against the existing intent/provider result rather than creating a second charge.
+
+After release, verify a class booking, cancellation, private booking, paid product and staff attendance with ordinary customer/staff permissions. Source presence and compilation do not establish that a payment provider accepted a transaction.
+
+Source: `README.md`, `package.json`, `env.example`, `features/integrations`, `features/keystone`.

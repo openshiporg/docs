@@ -1,0 +1,23 @@
+---
+title: "Private availability"
+description: "Maintain published instructor availability and time off."
+---
+
+Maintain published instructor availability and time off.
+
+**Open:** `/dashboard/platform/privates` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Availability in Privates.
+2. Select the instructor and recurring, one-time or time-off type.
+3. Enter the intended time range in the displayed studio time zone.
+4. Save and check a potential booking against the resulting availability.
+
+## Check the result
+
+Published availability is not a reserved appointment. Booking also checks conflicts and package eligibility.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

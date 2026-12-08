@@ -1,0 +1,24 @@
+---
+title: "Openfront Pilates"
+description: "Operate classes, machine spots, credits, memberships and private sessions."
+---
+
+Openfront Pilates serves reformer and Pilates studios. Customers browse sessions, book an available machine, use class credits and manage their account. Staff run schedules, rosters, attendance, private-session packages, billing, retail and operational follow-up.
+
+[Source repository](https://github.com/openshiporg/openfront-pilates).
+
+## Daily work
+
+| Task | Guide |
+|---|---|
+| Prepare the teaching day | [Scheduling](/docs/openfront/pilates/scheduling) |
+| Admit and mark clients | [Rosters](/docs/openfront/pilates/rosters) and [check-in](/docs/openfront/pilates/check-in) |
+| Book a private | [Privates](/docs/openfront/pilates/privates) |
+| Resolve money issues | [Billing](/docs/openfront/pilates/billing) |
+| Configure the studio | [Getting started](/docs/openfront/pilates/getting-started) |
+
+## Lifecycle
+
+Publish a class format and dated session → make an eligible booking with the correct credit and available spot → teach and mark attendance → resolve cancellation/no-show and finance exceptions → review utilization and pay evidence.
+
+The architecture is Next.js, Keystone, Prisma and PostgreSQL. The source includes `Organization` ownership and tenant-scoped relationships; do not infer cross-organization access from a shared deployment. Locations, rooms and numbered apparatus spots are distinct resources. Credits for group, private and duet/trio service are not interchangeable.

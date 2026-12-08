@@ -1,0 +1,19 @@
+---
+title: "Data model and ownership"
+description: "Understand the records behind classes, machines and paid entitlements."
+---
+
+The registry is `features/keystone/models/index.ts`.
+
+| Area | Records |
+|---|---|
+| Ownership and resources | Organization, Location, Room, Spot |
+| Teaching | Instructor, InstructorAvailability, ClassType, ClassSchedule, ClassInstance |
+| Customers | Member, User, Membership, MembershipTier |
+| Attendance | ClassBooking, AttendanceRecord, CheckIn |
+| Class credits | ClassPack, CreditGrant, CreditEntry |
+| Privates | SessionType, TrainingPackage, Appointment, TrainingCreditEntry |
+| Money/recovery | Payment, PaymentSession, PaymentEvent, RefundAttempt, StaffIntent |
+| Pay | PayRate, PayLine, PayrollRun |
+
+Do not confuse a recurring schedule with an occurrence, a facility check-in with class attendance, or a class credit with a private-package credit. Organization ownership and related-record validation constrain access; model presence is not permission to read every customer's financial history.

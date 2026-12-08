@@ -1,0 +1,12 @@
+---
+title: "Integrations and payment evidence"
+description: "Distinguish provider-backed actions from staff-recorded receipts."
+---
+
+Stripe is the configured card processor described by the current app. Its webhook route is `/api/payment-webhooks/pp_stripe`. Review provider settings and actual capability before offering checkout, subscription changes or saved-card fees.
+
+Front-desk terminal, cash and bank-transfer records document external receipt. Retain references and reconcile them; they are not automatic terminal or bank connections. Contact imports change supported profile data rather than importing a financial ledger.
+
+Operations notices, waiver review and privacy/safety tasks require actual staff evidence. A resolved queue item is not proof of external message delivery.
+
+Sources: `README.md`, `features/integrations`, `features/platform/billing`, `features/platform/operations`.

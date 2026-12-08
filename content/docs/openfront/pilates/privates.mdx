@@ -1,0 +1,23 @@
+---
+title: "Book a private session"
+description: "Reserve an appointment against a prepaid service package."
+---
+
+Reserve an appointment against a prepaid service package.
+
+**Open:** `/dashboard/platform/privates` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Privates and select Reserve.
+2. Choose the member’s eligible package.
+3. Pick the supported instructor, time and resource fields.
+4. Save once and review the appointment state.
+
+## Check the result
+
+A credit is reserved immediately. The package fixes service, duration, price and location; availability and conflicts are checked when saving. An expired package cannot book a later session.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

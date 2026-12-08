@@ -1,0 +1,12 @@
+---
+title: "GraphQL workflow boundaries"
+description: "Find the current booking, layout, credit and payment operations."
+---
+
+The endpoint is `/api/graphql`. Inspect `features/keystone/mutations` and the corresponding platform action before building a client; different workflows have different evidence contracts.
+
+Room and machine layout changes use `saveRoomLayout` and `setSpotOutOfService`. Their locking protects the same resources used by bookings. Spot records are not generally writable through generated CRUD.
+
+Roster actions are wrapped by `markRosterAttendance`, `undoRosterAttendance` and `promoteWaitlistBooking` in the platform. Read those wrappers for the underlying current command and required occurrence identifiers. Undoing attendance does not cancel the booking or restore its credit.
+
+Credit grants and entries, pay lines and periods, payment events and recovery intents are protected records. Use the supported domain command instead of rewriting their balances or status. Keep session, tenant scope and stable retry intent intact.

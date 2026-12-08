@@ -1,0 +1,16 @@
+---
+title: "Credit balances and history"
+description: "Group, private and duet/trio credits are separately typed grants and entries."
+---
+
+Group, private and duet/trio credits are separately typed grants and entries.
+
+## Daily handling
+
+Review the grant source, remaining quantity, valid-from and expiry before explaining eligibility. Use booking/cancellation/refund commands to change entitlement rather than editing remaining directly.
+
+## Guardrails
+
+Expiry is computed from dates, not a timer. Entries record grant, debit, restore, expire, refund or adjustment; unlimited quantity uses a distinct sentinel and is not an ordinary negative balance.
+
+Source: `features/keystone/models/Credits.ts`.

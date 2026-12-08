@@ -1,0 +1,16 @@
+---
+title: "Machines out of service"
+description: "A numbered spot can have an out-of-service window and a retained retirement history."
+---
+
+A numbered spot can have an out-of-service window and a retained retirement history.
+
+## Daily handling
+
+Use `setSpotOutOfService`, not a raw Spot update. Confirm the exact room, machine number and window, then review affected availability.
+
+## Guardrails
+
+The controlled command uses the room lock shared with bookings. A retired spot is retained for booking history rather than deleted.
+
+Source: `features/keystone/mutations/rooms.ts; features/keystone/models/Spot.ts`.

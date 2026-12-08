@@ -1,0 +1,24 @@
+---
+title: "Billing and recovery"
+description: "Resolve subscriptions, payment attempts, plan changes and refunds."
+---
+
+Resolve subscriptions, payment attempts, plan changes and refunds.
+
+**Open:** `/dashboard/platform/billing` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the recovery queues.
+2. Identify the exact member and existing attempt before acting.
+3. Use the supported provider-backed plan or payment action.
+4. Read the resulting state and reconcile any unconfirmed outcome.
+5. Refund through the payment workflow, not by editing credit balances.
+
+## Check the result
+
+An uncertain request is not a definite failure. Retain the original intent and provider identifiers rather than creating a second charge.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

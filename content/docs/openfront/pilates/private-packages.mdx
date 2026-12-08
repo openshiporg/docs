@@ -1,0 +1,23 @@
+---
+title: "Private packages"
+description: "Record prepaid service credits and keep their expiry."
+---
+
+Record prepaid service credits and keep their expiry.
+
+**Open:** `/dashboard/platform/privates` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Packages in Privates.
+2. Review the package service, duration, location, balance and expiry.
+3. Record a purchased package through the supported payment/evidence path.
+4. Review the resulting credits before booking.
+
+## Check the result
+
+Cancelling before the appointment starts returns the credit to the same package and expiry. It does not create a new unrestricted credit product.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens and actions` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
