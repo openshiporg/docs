@@ -1,0 +1,23 @@
+---
+title: "Publish or hide family reviews"
+description: "Review a family review before it appears publicly."
+---
+
+Review a family review before it appears publicly.
+
+**Open:** `/dashboard/platform/reviews` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Read the reviewer identity, rating and body.
+2. Choose Publish for approved public content.
+3. Use Hide when it should no longer appear.
+4. Inspect the public tutor page.
+
+## Check the result
+
+The current screen says families are offered Write a review after their third session. Only published reviews appear publicly. This is the independent Tutor product, not centre tutor recruitment.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/reviews/ReviewsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,24 @@
+---
+title: "Convert an inquiry"
+description: "Turn a parent\u2019s question into the correct family and billing arrangement."
+---
+
+Turn a parent’s question into the correct family and billing arrangement.
+
+**Open:** `/dashboard/platform/inquiries` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Read the message, subject and student level.
+2. Contact the guardian and use Mark contacted.
+3. Convert with the intended student name and pay-as-you-book, invoice or flat-monthly billing mode.
+4. Review the family and invitation result.
+5. Close inquiries that will not proceed.
+
+## Check the result
+
+Contact links open your email/phone channel. Marking contacted is a separate record action. Conversion is not proof the invitation was delivered.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/inquiries/InquiriesPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
