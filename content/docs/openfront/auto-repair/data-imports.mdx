@@ -1,0 +1,23 @@
+---
+title: "Preview and apply imports"
+description: "Bring customer and vehicle records over without assuming consent."
+---
+
+Bring customer and vehicle records over without assuming consent.
+
+**Open:** `/dashboard/platform/imports` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Upload the supported format and entity for the intended shop.
+2. Review previewed row actions and messages.
+3. Apply only after reviewing identity matches, or Discard.
+4. Review result counts and retained external IDs.
+
+## Check the result
+
+Imported people have no marketing consent. Reapplying uses external identity to avoid duplicate work; a file preview changes nothing until applied.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/integrations/screens/ImportsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

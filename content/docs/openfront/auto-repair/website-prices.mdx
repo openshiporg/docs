@@ -1,0 +1,23 @@
+---
+title: "Price list and website"
+description: "Publish the services and shop information customers actually see."
+---
+
+Publish the services and shop information customers actually see.
+
+**Open:** `/dashboard/platform/website` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review shop tagline, description and public visibility.
+2. Add or edit a service with description, from-price, duration and bookable flag.
+3. Set the intended published state.
+4. Open the public website and inspect the change.
+
+## Check the result
+
+Saving changes the public page immediately. If no shop is marked published, the current page explains that all active shops are shown. With no published prices, canned jobs appear with Request an estimate.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/website/screens/WebsitePage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

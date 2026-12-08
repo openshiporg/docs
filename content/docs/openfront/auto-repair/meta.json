@@ -24,6 +24,8 @@
     "settings",
     "roles-permissions",
     "external-dashboard",
+    "website-prices",
+    "data-imports",
     "---Storefront---",
     "storefront",
     "external-storefront",
