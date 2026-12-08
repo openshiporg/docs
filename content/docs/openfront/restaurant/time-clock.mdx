@@ -1,0 +1,24 @@
+---
+title: "Time clock and corrections"
+description: "Capture work, breaks, employee attestation and separate approval."
+---
+
+Capture work, breaks, employee attestation and separate approval.
+
+**Open:** `/dashboard/platform/time-clock` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Clock in when work begins.
+2. Start/end unpaid breaks and clock out after ending any open break.
+3. Review and attest the completed entry.
+4. Have a different manager approve it.
+5. Request a correction with actual times, break minutes and reason if needed.
+
+## Check the result
+
+Correction inputs use the device time zone. Corrections preserve original evidence and need separate approval, then employee review. CSV export pages through the selected range; rerun if live edits occur during export.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/staff/screens/TimeClockPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

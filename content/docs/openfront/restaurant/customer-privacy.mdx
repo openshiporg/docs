@@ -1,0 +1,23 @@
+---
+title: "Customer data requests"
+description: "Record evidence of privacy work and retention decisions."
+---
+
+Record evidence of privacy work and retention decisions.
+
+**Open:** `/dashboard/platform/privacy` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the request and customer context.
+2. Perform the actual records review or approved external action.
+3. Choose Record fulfillment evidence, Record retention decision or Request more information.
+4. Include the case/reference and completed action or retained-record reason.
+
+## Check the result
+
+These buttons do not automatically erase transaction records. Apply the restaurant’s retention policy and preserve the decision evidence.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/customers/screens/PrivacyPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
