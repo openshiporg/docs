@@ -1,0 +1,24 @@
+---
+title: "Open mic and bringer eligibility"
+description: "Run the signup list, lottery and call order."
+---
+
+Run the signup list, lottery and call order.
+
+**Open:** `/dashboard/platform/open-mic` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the upcoming open-mic show.
+2. Review signup opening time and each entrant’s method.
+3. Record bringer guests who actually arrived.
+4. Run lottery for waiting entrants when appropriate.
+5. Use the supported signup actions and review the resulting order.
+
+## Check the result
+
+A bringer below the required arrived-guest count is not eligible. The screen shows upcoming non-cancelled open-mic shows; no listed show is not proof that all historical signups disappeared.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/open-mic/screens/OpenMicPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

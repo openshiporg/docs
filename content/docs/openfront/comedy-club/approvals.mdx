@@ -1,0 +1,24 @@
+---
+title: "Independent manager approvals"
+description: "Review a refund, comp or table-check exception as a separate person."
+---
+
+Review a refund, comp or table-check exception as a separate person.
+
+**Open:** `/dashboard/platform/approvals` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Read the action type, target, amount and reason.
+2. Confirm the requester and linked order/show/check.
+3. Review expiry before approving.
+4. Use Approve only with independent manager authority.
+5. Return to the original action and confirm its actual result.
+
+## Check the result
+
+Approval is not execution or payment settlement. Expired approved/pending requests are shown as expired and must not be used as if current.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/approvals/screens/ApprovalsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
