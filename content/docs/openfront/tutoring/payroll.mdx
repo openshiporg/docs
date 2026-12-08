@@ -1,0 +1,10 @@
+---
+title: "Payroll records and route limits"
+description: "Use the current payroll command boundary without assuming a dedicated screen."
+---
+
+`PayLine` and `PayrollRun` are present in `features/keystone/models/money.ts`, with named payroll operations in `features/keystone/mutations/payroll.ts`. Review actual work evidence, rates, period and authority before locking or recording payout.
+
+The platform navigation names Payroll, Billing, Settings and My tutoring, but this checkout does not provide corresponding dedicated `app/dashboard/(admin)/platform` page wrappers for all of those entries. Do not tell staff to use a nonexistent Payroll screen. Use the supported API/current generated-record surfaces with the required authority, and family detail for implemented billing actions.
+
+A recorded payroll payout is not an automatic bank transfer or payroll-tax service. Keep the actual external reference and any correction trail. Do not edit pay-line status directly to imply funds were sent.

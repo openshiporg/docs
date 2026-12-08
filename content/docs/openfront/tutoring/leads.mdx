@@ -1,0 +1,23 @@
+---
+title: "Leads and enquiries"
+description: "Respond to prospective families and record the next step."
+---
+
+Respond to prospective families and record the next step.
+
+**Open:** `/dashboard/platform/leads` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the enquiry and review contact and programme interest.
+2. Record the actual contact or follow-up.
+3. Connect the work to the correct family and student.
+4. Arrange an assessment through the assessment workflow.
+
+## Check the result
+
+An enquiry is not an enrolment or a funded session. Do not create a second family just because a lead has different contact spelling.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

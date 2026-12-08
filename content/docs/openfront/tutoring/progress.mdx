@@ -1,0 +1,24 @@
+---
+title: "Progress reports"
+description: "Draft, review, publish and withdraw a family report."
+---
+
+Draft, review, publish and withdraw a family report.
+
+**Open:** `/dashboard/platform/progress` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open or create the report for the student and period.
+2. Review attendance totals and the goal snapshot.
+3. Enter narrative and next steps under Review and publish.
+4. Publish when correct.
+5. Withdraw with a reason if a published report must be corrected.
+
+## Check the result
+
+Published/read-by-family states are distinct. Goals are a period snapshot, not a live replacement of the learning plan.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

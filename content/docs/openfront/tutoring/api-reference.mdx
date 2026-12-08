@@ -1,0 +1,17 @@
+---
+title: "GraphQL workflow reference"
+description: "Locate the current tutoring-centre read and write operations."
+---
+
+The endpoint is `/api/graphql`. Mutations are grouped under `features/keystone/mutations`: assessments, families, memberships, schedule, tutors, billing, payroll and onboarding. Public/customer reads are in `features/keystone/queries/storefront.ts`.
+
+| Task | Operations present in the current source/callers |
+|---|---|
+| Guardian | `registerGuardian`, `authenticateUserWithPassword`, `myFamily` |
+| Assessment | `assessmentSlots`, `bookAssessment`, `startAssessment`, `cancelAssessment` |
+| Enrolment | `startEnrolmentCheckout`, `completeEnrolmentCheckout`, `myEnrolment` |
+| Booking | `openSessions`, `bookSession`, `joinWaitlist`, `cancelBooking`, `rescheduleBooking` |
+| Placement | `confirmTutor`, `requestRematch` |
+| Finance | `myInvoices`, `payInvoice`, `refreshPayment` |
+
+Inspect exact current signatures and actor requirements before calling. Keep the command intent key stable for a retry of the same request. GraphQL transport success is not domain success, paid funding or tutor acceptance.

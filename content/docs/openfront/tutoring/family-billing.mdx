@@ -1,0 +1,24 @@
+---
+title: "Family billing and invoices"
+description: "Collect fees and review memberships from the actual family billing tab."
+---
+
+Collect fees and review memberships from the actual family billing tab.
+
+**Open:** `/dashboard/platform/families` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the family and choose Memberships and invoices.
+2. Review invoice lines, paid/credited amounts and balance.
+3. Record a real offline payment with its reference when authorized.
+4. Use the supported refund or membership change form.
+5. Review the resulting credit/funding state.
+
+## Check the result
+
+The family billing link is `/dashboard/platform/families/[id]?tab=billing`. The sidebar Billing entry does not establish a dedicated `/platform/billing` route in this checkout.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

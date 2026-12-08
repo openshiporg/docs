@@ -1,0 +1,24 @@
+---
+title: "Tutor matching"
+description: "Rank eligible tutors and send a placement offer."
+---
+
+Rank eligible tutors and send a placement offer.
+
+**Open:** `/dashboard/platform/matching` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the waiting/trial placement queue.
+2. Choose Rank tutors for the enrolment.
+3. Review fit reasons, preferred-time matches and pay rate if authorized.
+4. Send the offer to the intended tutor.
+5. Review its response or withdraw a sent offer when needed.
+
+## Check the result
+
+No candidates means review subjects, levels, availability and verified credentials. Do not force-match an ineligible tutor through a generic relationship edit.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

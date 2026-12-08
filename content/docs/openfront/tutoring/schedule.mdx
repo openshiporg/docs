@@ -1,0 +1,23 @@
+---
+title: "Schedule"
+description: "Operate sessions with capacity, tutor and room context."
+---
+
+Operate sessions with capacity, tutor and room context.
+
+**Open:** `/dashboard/platform/schedule` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the intended dated session.
+2. Review start/end, centre time zone, room, tutor and places.
+3. Use the supported session controls for scheduled or needs-cover sessions.
+4. Review bookings and waitlist separately.
+
+## Check the result
+
+A series, session, booking and enrolment are different records. Changing a recurring arrangement is not the same as cancelling one student’s booking.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

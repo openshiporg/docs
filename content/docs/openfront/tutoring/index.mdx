@@ -1,0 +1,25 @@
+---
+title: "Openfront Tutoring"
+description: "Operate tutoring centres, family learning plans, tutor matching and funded sessions."
+---
+
+Openfront Tutoring runs a tutoring-centre business with families, students, assessments, learning plans, enrolments, tutor matching, sessions, credit funding and progress reports. It is separate from [Openfront Tutor](/docs/openfront/tutor); do not use Tutor's routes or settings for this product.
+
+[Source repository](https://github.com/openshiporg/openfront-tutoring).
+
+## Daily work
+
+| Work | Guide |
+|---|---|
+| Respond to a parent | [Leads](/docs/openfront/tutoring/leads) and [families](/docs/openfront/tutoring/families) |
+| Establish a learning plan | [Assessments](/docs/openfront/tutoring/assessments) and [students](/docs/openfront/tutoring/students) |
+| Start tuition | [Enrolments](/docs/openfront/tutoring/enrolments) and [matching](/docs/openfront/tutoring/matching) |
+| Run the teaching day | [Schedule](/docs/openfront/tutoring/schedule) |
+| Collect and explain fees | [Family billing](/docs/openfront/tutoring/family-billing) |
+| Report progress | [Progress reports](/docs/openfront/tutoring/progress) |
+
+## Lifecycle and ownership
+
+Enquiry → assessment → learning plan → funded enrolment → eligible tutor match → scheduled session → attendance/session evidence → family progress report. Centre delivery, online delivery and in-home arrangements retain distinct location/mode data.
+
+Business, location memberships and family/guardian relationships define access. Managers are centre-scoped; guardians see their own family's records; tutor status and verified credentials constrain matching. The architecture is Next.js, Keystone, Prisma and PostgreSQL with named GraphQL commands. Navigation entries do not prove a dedicated route exists; see the documented limits for Billing, Payroll and My tutoring.

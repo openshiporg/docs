@@ -404,5 +404,14 @@
     "color": "#0f766e",
     "href": "/docs/openfront/pilates",
     "sourceUrl": "https://github.com/openshiporg/openfront-pilates"
+  },
+  {
+    "id": "tutoring",
+    "repository": "openfront-tutoring",
+    "name": "Tutoring",
+    "description": "Tutoring-centre families, assessments, enrolments, matching, sessions, funding and progress.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/tutoring",
+    "sourceUrl": "https://github.com/openshiporg/openfront-tutoring"
   }
 ]

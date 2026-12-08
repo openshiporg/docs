@@ -1,0 +1,12 @@
+---
+title: "Payments, communication and external evidence"
+description: "Know which events need provider configuration or staff verification."
+---
+
+Card purchase uses configured Stripe credentials and invoice/payment refresh operations. Preserve the existing payment session/attempt when reconciling an uncertain result. An invoice or reserved assessment is not proof of payment.
+
+Tutor credentials, background checks, offline payment references and payroll payout evidence are records of actual external work reviewed by staff. They are not automatic external-check or bank-transfer integrations.
+
+Account setup/password email and notification delivery depend on the configured communication implementation. Account creation/authentication does not establish that an email reached the tutor or guardian.
+
+Source: `features/keystone/mutations/billing.ts`, `tutors.ts`, `payroll.ts`, family forms and integration source.

@@ -1,0 +1,23 @@
+---
+title: "Family reviews"
+description: "Record and moderate reviews with their actual target."
+---
+
+Record and moderate reviews with their actual target.
+
+**Open:** `/dashboard/platform/families` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Reviews on the family detail.
+2. Record the review with the supported tutor/programme/location target.
+3. Review content and consent for the intended publication.
+4. Publish or moderate through the current action.
+
+## Check the result
+
+A review must have the required target. Do not expose private student notes as review content.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,27 @@
+---
+title: "Self-hosting and deployment"
+description: "Deploy the current tutoring-centre app rather than following inherited starter identities."
+---
+
+Use the Node engine and scripts in the current `package.json`, PostgreSQL and the lockfile. Set `DATABASE_URL` and a private `SESSION_SECRET` through the host. Review actual environment reads in `features/keystone` and payment integrations instead of copying starter credentials.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+Inspect the scripts first: builds may run Keystone generation and migration deployment. Back up the target database before a schema release. Do not run migration generation against a business database or reset it to get a build through.
+
+## External services
+
+Card payment depends on the configured Stripe adapter. The current storefront uses invoice/payment operations and provider result refresh. Confirm the adapter's public/server key fields and signed callback handler in the current source. SMTP and account-setup email must be verified separately; account creation alone does not prove email delivery.
+
+## Retain evidence
+
+Keep database backups, uploaded tutor credentials and any configured storage durable. Protect student learning/medical notes and family billing data. Preserve command receipts, payment attempts and credit entries for recovery.
+
+After release, exercise guardian registration, assessment/enrolment funding, session booking and staff attendance with ordinary scoped accounts. Source QA notes are historical evidence, not proof this deployment works now.
+
+Source: `package.json`, `features/keystone`, `features/integrations`, `app/api`.

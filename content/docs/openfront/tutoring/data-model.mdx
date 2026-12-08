@@ -1,0 +1,19 @@
+---
+title: "Data model and ownership"
+description: "Understand the records behind the centre learning lifecycle."
+---
+
+The registry is `features/keystone/models/index.ts`.
+
+| Area | Records |
+|---|---|
+| Business/centre | Business, BusinessSettings, Location, LocationMembership, Room, Closure |
+| Catalogue | Subject, Level, Program, MembershipPlan, Package, PromoCode |
+| People | Family, Student, Lead, Tutor, TutorSubject, TutorAvailability, TutorCredential, TutorApplication |
+| Learning | Assessment, AssessmentResult, LearningPlan, PlanGoal, Enrollment, Offer |
+| Teaching | SessionSeries, Session, Booking, SessionReport, WaitlistEntry, ProgressReport |
+| Funding | Membership, StudentPackage, CreditGrant, CreditEntry, Invoice, CreditNote, Payment, Refund |
+| Staff money | PayLine, PayrollRun |
+| Control | Task, Message, NotificationLog, Review, ChangeEvent, CommandReceipt |
+
+Guardians link to families; students are not staff accounts. Managers are scoped through centre membership. Tutor eligibility includes subject/level, availability and verified evidence. Use the current amount/minute contracts in the model and command rather than inferring units from a UI label.

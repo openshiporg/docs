@@ -1,0 +1,18 @@
+---
+title: "Guardian storefront"
+description: "Follow the public assessment, enrolment and family-account journeys."
+---
+
+Public routes include `/programs`, programme detail, `/locations`, `/tutors`, `/pricing`, `/schedule`, `/assessment`, `/contact` and `/policies`.
+
+## Assessment and enrolment
+
+A guardian requests an assessment through the supported slot operation and views confirmation. Enrolment starts from `/enrol/[programSlug]`, continues through checkout and the confirmed enrolment page. An enrolment/invoice can exist while card processing is unavailable or still pending; do not describe that as funded tuition.
+
+## Family account
+
+Account pages include schedule, bookings, booking detail, progress/learning plans, credits, billing and invoice detail. Guardian reads are family-owned. A schedule join link is time-sensitive; do not expose private session links to unrelated users.
+
+The historical `docs/STOREFRONT-ROUTES.md` contains stale “waiting” notes: current tutor mutations include `confirmTutor` and `requestRematch`, and current platform QA records guardian registration. Check the current backend and caller before declaring a feature missing. Self-service family-profile editing is not assumed from the presence of a profile page.
+
+Source: `app/(storefront)`, `features/keystone/queries/storefront.ts`, current mutations and `features/storefront`.

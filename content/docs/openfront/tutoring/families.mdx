@@ -1,0 +1,23 @@
+---
+title: "Families"
+description: "Keep guardians, children, credit, billing and contact history together."
+---
+
+Keep guardians, children, credit, billing and contact history together.
+
+**Open:** `/dashboard/platform/families` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the family and open its detail.
+2. Review guardians, billing email, centre and contact information.
+3. Use Children to add or edit the intended child.
+4. Use the dedicated Credits, Memberships and invoices, Contact, Tasks or Reviews tab for the next task.
+
+## Check the result
+
+Family detail exposes capability-specific views. A teaching role may see the student without permission to see money totals.
+
+## Source boundary
+
+This workflow is implemented in `features/platform workspace screens/actions and features/keystone/mutations` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

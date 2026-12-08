@@ -1,0 +1,20 @@
+---
+title: "Getting started"
+description: "Configure centres, programmes, staff and funding before accepting enrolments."
+---
+
+1. Deploy the application with PostgreSQL and private secrets, then apply committed migrations.
+2. Create the first authorized administrator and use `/dashboard/platform/onboarding` for initial business setup.
+3. Review centres, room capacity, hours, closures and staff location memberships.
+4. Review subjects, levels, programmes, plans, packages and promotion terms.
+5. Create or approve tutor records; verify background-check evidence and add subjects and weekly availability before activation/matching.
+6. Configure payment providers and customer communication. Do not promise online card completion without configured credentials.
+7. Create a family and student, book an assessment, propose a learning plan and review the enrolment/funding path.
+
+## Before opening
+
+Exercise a complete guardian and staff journey on your deployment. Verify that pending-payment enrolments remain unfunded until invoice payment confirmation. Review centre scope as a manager and family ownership as a guardian, not only as the owner.
+
+The inherited README describes the starter rather than the current tutoring business. For current setup behavior use the onboarding mutation, actual models and platform screens.
+
+Source: `features/keystone/mutations/onboarding.ts`, `features/platform/onboarding`, `features/keystone/models/index.ts`.
