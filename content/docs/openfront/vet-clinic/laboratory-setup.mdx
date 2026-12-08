@@ -1,0 +1,24 @@
+---
+title: "Laboratories, tests and result codes"
+description: "Maintain the actual laboratory catalogue and result mappings."
+---
+
+Maintain the actual laboratory catalogue and result mappings.
+
+**Open:** `/dashboard/platform/laboratories` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Add the laboratory with reference/in-house kind and intake method.
+2. Add tests linked to the published laboratory fee and intended species.
+3. Map the external result code to the practice analyte and unit conversion.
+4. Review incoming results after a mapping change.
+5. Retire obsolete labs/tests instead of deleting history.
+
+## Check the result
+
+Unknown result codes are retained but not flagged against a range. Choosing adapter intake alone does not establish a working lab connection. Add the in-house catalog only adds missing records; review its reference ranges clinically.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/labs/screens/LabSetupPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
