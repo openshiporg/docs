@@ -1,0 +1,24 @@
+---
+title: "Generate and submit the NHSN week"
+description: "Prepare the weekly respiratory vaccination/case CSV and record external submission evidence."
+---
+
+Prepare the weekly respiratory vaccination/case CSV and record external submission evidence.
+
+**Open:** `/dashboard/platform/nhsn` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Generate the week using its Monday start.
+2. Resolve the listed problems.
+3. Download Export CSV and upload through the actual NHSN process.
+4. Only then choose I uploaded it.
+5. Record the confirmation returned by NHSN.
+
+## Check the result
+
+Nothing is transmitted to NHSN by this screen. Generated, uploaded and confirmed are separate states; do not mark a confirmation from file generation alone.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/workforce/screens/NhsnPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

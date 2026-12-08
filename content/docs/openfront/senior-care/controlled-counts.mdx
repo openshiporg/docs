@@ -1,0 +1,24 @@
+---
+title: "Run a blind controlled count"
+description: "Record two nurses\u2019 actual counts without revealing the expected balance."
+---
+
+Record two nurses’ actual counts without revealing the expected balance.
+
+**Open:** `/dashboard/platform/counts` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Select the assigned community and unit.
+2. Start the shift count and identify the incoming nurse.
+3. Each assigned nurse counts every controlled supply blindly.
+4. Finish only after both have entered every supply.
+5. Escalate discrepancies to the authorized resolver with notes and witness evidence.
+
+## Check the result
+
+Counting nurses do not receive expected balances. DON/pharmacy authority controls balance visibility; resolving a difference is not permission to hide a loss.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/emar/screens/CountsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
