@@ -44,5 +44,6 @@
     "data-model",
     "api-reference",
     "troubleshooting"
-  ]
+  ],
+  "icon": "BookOpen"
 }
