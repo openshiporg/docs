@@ -1,6 +1,6 @@
 ---
 title: Getting started with Dental
-description: Install Openfront Dental, configure it, and load the sample practice.
+description: Install Openfront Dental and configure the practice safely.
 icon: Terminal
 ---
 
@@ -46,7 +46,6 @@ DENTAL_SECRET_KEY=   # 32 bytes, hex or base64
 | `OPENROUTER_API_KEY`, `OPENROUTER_MODEL`, `OPENROUTER_MAX_TOKENS` | The model used by the assistant. |
 | `TURNSTILE_SECRET_KEY` | Cloudflare Turnstile check on public booking. |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM` | Mail for password resets and portal codes. |
-| `DENTAL_ALLOW_SAMPLE_PRACTICE` | Set to `true` to allow the sample practice on a production deployment. |
 | `PUBLIC_SIGNUPS_ALLOWED` | Allows staff self-signup when set. |
 | `NEXT_PUBLIC_APP_URL` | Public base URL used in links. |
 
@@ -71,11 +70,13 @@ Open `/dashboard/init` and create the first user. Its role, **Practice Owner**, 
 </Step>
 <Step>
 
-### Load the sample practice
+### Configure the practice
 
-Open the onboarding card and run **Practice, locations, people and controls** (`loadPracticeSetup`). It loads Bayview Family Dental (Tampa and Brandon, FL), the jurisdiction packs with every rule flagged for verification, the roles with separated duties and the maker-checker approval policies, plus families, patients and appointments. Every sample name, birth date, phone and address is invented, and every seeded record is marked synthetic.
+Review Practice settings, locations, operatories, people, jurisdiction packs and separated approval duties before entering patient records.
 
-Seeded staff cannot sign in until an owner sets their password. A production deployment refuses the sample practice unless `DENTAL_ALLOW_SAMPLE_PRACTICE=true` is set.
+**Current setup limitation:** `loadPracticeSetup` loads Bayview-branded, generated practice activity as well as reference configuration, and the source refuses that loader on an ordinary production deployment. It is not a clean, empty-business onboarding path. Do not enable a bypass or run this loader over an operating practice. Configure the business through its existing settings and approved record workflows; separating reference setup from generated activity requires a backend change outside this documentation task.
+
+Loaded staff have no sign-in password until an owner provisions access through the supported people/account workflow.
 
 </Step>
 </Steps>
