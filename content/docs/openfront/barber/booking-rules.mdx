@@ -1,0 +1,23 @@
+---
+title: "Booking rules and unpaid holds"
+description: "Set when clients can reserve your time."
+---
+
+Set when clients can reserve your time.
+
+**Open:** `/dashboard/platform/setup` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review timezone, slot interval and cleanup buffer.
+2. Set minimum notice and maximum advance days.
+3. Review cancellation window and Hold unpaid bookings for.
+4. Save and check the public booking page.
+
+## Check the result
+
+The profile model defaults unpaid holds to 6 hours and allows 1–72. Requested deposit bookings are not confirmed payments. Today is a bounded list of up to 60 open requested/confirmed appointments, not only today’s visits.
+
+## Source boundary
+
+This workflow is implemented in `features/keystone/models/BarberProfile.ts; features/platform/today/TodayPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
