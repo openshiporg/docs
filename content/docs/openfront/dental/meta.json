@@ -25,6 +25,8 @@
     "settings",
     "roles-permissions",
     "external-dashboard",
+    "sign-in-security",
+    "data-import-export",
     "---Storefront---",
     "storefront",
     "external-storefront",
