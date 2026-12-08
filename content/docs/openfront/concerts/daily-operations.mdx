@@ -1,0 +1,23 @@
+---
+title: "Promoter daily handoffs"
+description: "Keep booking, ticketing, door and settlement evidence distinct."
+---
+
+Keep booking, ticketing, door and settlement evidence distinct.
+
+**Open:** `/dashboard/platform/events` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the event’s venue/date and accepted artist offer.
+2. Check published chart, price levels and production holds.
+3. Open Box office for order work and Door for actual admission.
+4. After the show, review actual expenses and settlement versions.
+
+## Check the result
+
+This is the independent promoter product. Venue-specific room rental, insurance and promoter statement workflows belong to Openfront Venue and must not be assumed present here.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/lib/navigation.ts; features/keystone/models/index.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

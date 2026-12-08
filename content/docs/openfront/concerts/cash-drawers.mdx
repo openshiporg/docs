@@ -1,0 +1,24 @@
+---
+title: "Cash drawer report"
+description: "Review cashier shifts, cash totals and close variances."
+---
+
+Review cashier shifts, cash totals and close variances.
+
+**Open:** `/dashboard/platform/box-office/drawers` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Choose the opened-date range.
+2. Review opening float, cash sales, refunds and closed variance.
+3. Inspect each open or closed drawer.
+4. Use authorized manager close for another cashier’s open drawer only after counting and review.
+5. Narrow the range if the 200-record limit warning appears.
+
+## Check the result
+
+The current report uses America/Los_Angeles as its store clock. It is not automatically every event’s venue time zone. Drawer report access requires order-management or payment-read authority; force close requires adjustment approval.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/box-office/screens/DrawerReportPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
