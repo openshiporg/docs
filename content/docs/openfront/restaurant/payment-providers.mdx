@@ -27,7 +27,9 @@ Needs `STRIPE_SECRET_KEY`, `NEXT_PUBLIC_STRIPE_KEY`, and `STRIPE_WEBHOOK_SECRET`
 
 ### PayPal (`pp_paypal_paypal`)
 
-Needs `NEXT_PUBLIC_PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, and `PAYPAL_WEBHOOK_ID`. Sandbox is used unless `NEXT_PUBLIC_PAYPAL_SANDBOX=false`. Used for storefront checkout with PayPal approval, capture, refunds, and verified webhooks. The POS payment screen has no PayPal tender.
+The adapter reads `NEXT_PUBLIC_PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, and `PAYPAL_WEBHOOK_ID`. It implements storefront approval, capture, refunds and verified webhooks; POS has no PayPal tender.
+
+**Configuration caution:** the current adapter does not select PayPal’s production API by default. Have the deployment operator inspect `features/integrations/payment/paypal.ts` and explicitly confirm the production endpoint before enabling this provider for customer charges. A saved provider record alone does not establish production processing. This documentation task does not change the adapter.
 
 ### Manual (`pp_system_default`)
 

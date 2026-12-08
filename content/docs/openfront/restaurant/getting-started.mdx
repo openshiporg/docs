@@ -4,7 +4,7 @@ description: Clone Openfront Restaurant, configure PostgreSQL, sessions, and S3 
 icon: Terminal
 ---
 
-This guide sets up one restaurant on your own machine or server. Onboarding creates sample setup records: store settings, menu, modifiers, kitchen stations, floors, sections, tables, and payment provider records. It does not create provider accounts or prove that payments, delivery zones, or staff permissions are ready for service.
+This guide sets up one restaurant on your own machine or server. Onboarding creates initial setup records: store settings, menu, modifiers, kitchen stations, floors, sections, tables, and payment provider records. It does not create provider accounts or prove that payments, delivery zones, or staff permissions are ready for service.
 
 ## Hosted app
 
@@ -49,11 +49,9 @@ Optional settings read by the code:
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | Stripe adapter and webhook signature checks |
 | `NEXT_PUBLIC_STRIPE_KEY` (falls back to `STRIPE_PUBLISHABLE_KEY` in some server code) | Stripe card form in storefront checkout and POS |
 | `NEXT_PUBLIC_PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_WEBHOOK_ID` | PayPal adapter and webhook verification |
-| `NEXT_PUBLIC_PAYPAL_SANDBOX` | PayPal sandbox mode. Sandbox is used unless this is `false` |
 | `OPENROUTER_API_KEY`, `OPENROUTER_MODEL`, `OPENROUTER_MAX_TOKENS` | Shared keys for the dashboard AI assistant |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM` | Password reset email, order notifications, and campaigns |
 | `SMTP_STORE_LINK` | Base link used in password reset emails |
-| `MAIL_USER` | Only checked to log Ethereal test-mail preview links |
 | `PUBLIC_SIGNUPS_ALLOWED` | Set to `true` to open `/dashboard/signup` |
 | `NEXT_PUBLIC_BACKEND_URL` | Points the storefront GraphQL client at another host. Defaults to the current origin |
 | `NEXT_PUBLIC_VIEW_ORDER` | Fallback dashboard field view order when the generated file is missing |
