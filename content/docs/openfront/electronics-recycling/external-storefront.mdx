@@ -1,0 +1,10 @@
+---
+title: "Build a custom customer site"
+description: "Retain the separate client, buyer and certificate-verification boundaries."
+---
+
+Read `features/storefront`, `docs/STOREFRONT-MATRIX.md` and the current custom GraphQL operations before designing a replacement. Preserve public lot teasers, approved-buyer access, organization-owned client records and protected downloads.
+
+Interview the business about pickup form fields, accepted-item fees, lot manifest presentation, bid basis, payment explanation and collection instructions. Render actual refused/awaiting-review states; do not call a pickup scheduled immediately after request submission or call a transfer paid before confirmation.
+
+Use the supported operations and cookie session. Never grant public access to internal asset, settlement or customer lists to simplify the front end.

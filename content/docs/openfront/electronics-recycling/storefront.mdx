@@ -1,0 +1,18 @@
+---
+title: "Client and buyer storefront"
+description: "Separate recycling requests from buyer purchasing."
+---
+
+## Public pages
+
+`/recycle` describes accepted items, fees and facilities. `/request-pickup` submits collection/drop-off information and creates the client account. `/lots` and `/lots/[lotNumber]` expose the public lot view. `/buyers` explains purchasing rules and `/buyers/apply` starts an application. `/verify/[code]` checks a certificate code.
+
+## Client journey
+
+The client portal at `/client` includes jobs and invoices. The customer requests a job, reviews its quote, accepts and follows its collection/processing evidence. Use the organization's authenticated account; do not expose generated list queries across organizations.
+
+## Buyer journey
+
+The buyer portal includes bids, orders and invoices. Buyer approval, bid acceptance, payment and physical release are separate milestones. Check the actual order and invoice state before showing collection instructions.
+
+Source: `app/(storefront)`, `docs/STOREFRONT-MATRIX.md`, `features/keystone/mutations/operations.ts`.

@@ -1,0 +1,23 @@
+---
+title: "Outbound shipments"
+description: "Document shipment and downstream receipt separately."
+---
+
+Document shipment and downstream receipt separately.
+
+**Open:** `/dashboard/platform/outbound` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the shipment and included lines.
+2. Record carrier, bill of lading and shipped time when it leaves.
+3. After actual receipt, confirm received weight and attach the receipt.
+4. Close only when the receiving evidence is resolved.
+
+## Check the result
+
+Shipped is not received. Keep weight discrepancies visible and do not assume carrier booking proves delivery.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

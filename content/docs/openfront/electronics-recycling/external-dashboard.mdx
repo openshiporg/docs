@@ -1,0 +1,10 @@
+---
+title: "Build a custom operator dashboard"
+description: "Keep the collection-to-settlement evidence chain intact."
+---
+
+Start with `features/platform/lib/navigation.ts`, workspace screens, `features/keystone/access.ts` and `features/keystone/mutations/operations.ts`. The operator workspaces are grouped as Today, Sell, Collect, Process, Comply, Money, Clients and Settings.
+
+Interview each staff role about its queue, scanning input, asset batches, evidence capture and finance handoff. Keep collection distinct from receiving, sanitisation result distinct from verification, award distinct from payment, and shipment distinct from receipt.
+
+Custom operations take `input: JSON`; the current operation contract returns business success/error/data. Check business errors in addition to HTTP and GraphQL transport status. Do not silently fall back to raw CRUD when an authorized command refuses a transition.

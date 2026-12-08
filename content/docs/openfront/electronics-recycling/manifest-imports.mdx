@@ -1,0 +1,24 @@
+---
+title: "Manifest imports"
+description: "Upload, map, validate and commit a spreadsheet manifest."
+---
+
+Upload, map, validate and commit a spreadsheet manifest.
+
+**Open:** `/dashboard/platform/manifest-imports` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Upload the file.
+2. Choose the sheet and header row and map each required column.
+3. Validate and resolve errors.
+4. Commit to the intended lot or asset-import destination.
+5. Review the imported rows before publishing.
+
+## Check the result
+
+A saved mapping is not a successful import. Check duplicates and serial identity before committing financial or custody-related data.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,24 @@
+---
+title: "Openfront Electronics Recycling"
+description: "Run collection, asset processing, sanitisation, resale and client settlement."
+---
+
+Openfront Electronics Recycling supports an electronics reuse and recycling business: collect a client's equipment, maintain custody, audit serialized assets, document sanitisation, sell suitable lots to approved buyers and settle the client's share.
+
+[Source repository](https://github.com/openshiporg/openfront-electronics-recycling).
+
+## Daily work
+
+| Team | Start here |
+|---|---|
+| Client service | [Requests and jobs](/docs/openfront/electronics-recycling/jobs) |
+| Logistics | [Dispatch](/docs/openfront/electronics-recycling/dispatch) and [receiving](/docs/openfront/electronics-recycling/receiving) |
+| Processing | [Audit bench](/docs/openfront/electronics-recycling/audit) and [sanitisation](/docs/openfront/electronics-recycling/sanitization) |
+| Sales | [Lots](/docs/openfront/electronics-recycling/lots) and [buyer orders](/docs/openfront/electronics-recycling/orders) |
+| Finance | [Payments](/docs/openfront/electronics-recycling/payments) and [settlements](/docs/openfront/electronics-recycling/settlements) |
+
+## Lifecycle
+
+Request → quote and acceptance → scheduled collection → receiving and seal check → asset audit → sanitisation and verification → disposition → resale or downstream shipment → certificate and financial settlement.
+
+Client organizations, their sites, buyer accounts and staff permissions are separate ownership boundaries. Customer portals must not expose another organization's jobs or another buyer's orders. The architecture is Next.js, Keystone and PostgreSQL; named GraphQL operations implement the lifecycle. A recorded sanitisation result documents external work; it does not itself erase hardware.

@@ -1,0 +1,23 @@
+---
+title: "Import an erasure report"
+description: "Map external erasure results into the asset evidence history."
+---
+
+Map external erasure results into the asset evidence history.
+
+**Open:** `/dashboard/platform/sanitization` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Import an erasure report.
+2. Upload the actual report and select its tool context.
+3. Review validation and asset matches before committing.
+4. Commit the checked import and inspect affected records.
+
+## Check the result
+
+Checking and committing are distinct operations. A file upload alone does not establish that each serial matched or passed.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

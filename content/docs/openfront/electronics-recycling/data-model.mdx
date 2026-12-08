@@ -1,0 +1,10 @@
+---
+title: "Data model and ownership"
+description: "Locate the client, asset, resale and finance records."
+---
+
+The authoritative registry is `features/keystone/models/index.ts`, composing `peopleLists`, `buySideLists`, `sellSideLists` and `moneyLists`.
+
+Key records include client organizations and sites; jobs and containers; assets and sanitisation records; custody events; lots and buyer orders; invoices, payments and refunds; certificates; downstream vendors and shipment lines; settlements; audit events.
+
+Client organizations own their portal records. Buyers have a separate approval and purchase context. Staff capabilities determine collection, receiving, audit, sanitisation, verification, award, certificate and finance authority. Money fields use integer minor units and rates use basis points. Do not send a displayed decimal price directly as an integer minor-unit API field.

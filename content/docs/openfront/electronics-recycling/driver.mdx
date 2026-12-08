@@ -1,0 +1,23 @@
+---
+title: "Driver collections"
+description: "Record the physical collection and client handover."
+---
+
+Record the physical collection and client handover.
+
+**Open:** `/dashboard/platform/driver` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the assigned stop.
+2. Check the equipment, containers and seal information.
+3. Attach collection photos and capture the client signature through the form.
+4. Submit collection and check the job status.
+
+## Check the result
+
+Do not record receipt at the processing facility from a collection signature. Receiving is a separate custody step.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

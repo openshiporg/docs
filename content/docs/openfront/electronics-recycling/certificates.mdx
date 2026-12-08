@@ -1,0 +1,23 @@
+---
+title: "Issue and revoke certificates"
+description: "Create client evidence only after required processing is complete."
+---
+
+Create client evidence only after required processing is complete.
+
+**Open:** `/dashboard/platform/certificates` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the completed job or Certificates workspace.
+2. Select the supported certificate type.
+3. Issue and inspect the generated document.
+4. For an error, revoke with a reason and reissue through the replacement workflow.
+
+## Check the result
+
+Certificate records document your processing evidence; the software itself does not confer an external certification.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

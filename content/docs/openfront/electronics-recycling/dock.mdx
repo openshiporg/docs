@@ -1,0 +1,23 @@
+---
+title: "Dock calendar"
+description: "Coordinate buyer pickups and client drop-offs."
+---
+
+Coordinate buyer pickups and client drop-offs.
+
+**Open:** `/dashboard/platform/dock` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Select the date and facility.
+2. Review booked slots against dock capacity.
+3. Open the related job or order to make a permitted booking change.
+4. Confirm the arriving party against the booking.
+
+## Check the result
+
+The dock calendar coordinates visits; receiving and release remain their own evidence-producing tasks.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

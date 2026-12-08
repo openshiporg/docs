@@ -1,0 +1,19 @@
+---
+title: "GraphQL workflow reference"
+description: "Find the implemented operations behind each staff task."
+---
+
+The application uses `/api/graphql`. Current signatures are in `features/keystone/mutations/operations.ts`; `docs/FEATURE-MATRIX.md` maps operations to screens.
+
+| Workflow | Operations |
+|---|---|
+| Job | `submitPickupRequest`, `quoteJob`, `recordJobAcceptance`, `scheduleJob`, `startProcessing`, `completeJob`, `closeJob` |
+| Asset | `auditAsset`, `setAssetDisposition`, `placeAssetHold`, `releaseAssetHold` |
+| Imports | `mapManifest`, `validateManifest`, `commitManifest` |
+| Security evidence | `recordSanitization`, `importErasureReport`, `sanitizationSample`, `verifySanitization` |
+| Certificates | `issueCertificate`, `revokeCertificate`, `staffDownloadFile` |
+| Downstream | `shipOutbound`, `confirmOutboundReceipt`, `massBalanceReport` |
+| Finance | `confirmBankTransfer`, `rejectBankTransfer`, `checkPaymentSession`, `refundPayment` |
+| Client payout | `buildSettlement`, `submitSettlementForReview`, `publishSettlement`, `recordSettlementPayout` |
+
+Use current argument shapes and actor scope. A mutation's success must be checked before advancing the UI. Keep protected files behind the supported download boundary.

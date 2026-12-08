@@ -1,0 +1,23 @@
+---
+title: "Dispatch"
+description: "Assign the pickup date, window, driver and vehicle."
+---
+
+Assign the pickup date, window, driver and vehicle.
+
+**Open:** `/dashboard/platform/dispatch` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find an accepted job.
+2. Confirm address, dock, liftgate, opening hours and access notes.
+3. Set date, window, driver and vehicle, then save.
+4. Review the job schedule and driver stop.
+
+## Check the result
+
+A requested date is a preference, not a confirmed booking. Scheduling and collection are separate states.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

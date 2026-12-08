@@ -1,0 +1,24 @@
+---
+title: "Payments and refunds"
+description: "Confirm transfers, check uncertain card results and issue authorized refunds."
+---
+
+Confirm transfers, check uncertain card results and issue authorized refunds.
+
+**Open:** `/dashboard/platform/payments` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Match submitted transfers with the bank statement.
+2. Confirm with the bank reference and paid-on details, or reject with a reason.
+3. Record actual cheque or other supported offline receipt.
+4. Use the payment-session check action for uncertain cards.
+5. Refund against the original payment with amount, reason and stable intent key.
+
+## Check the result
+
+A submitted transfer is not cleared funds. Do not repeat a card payment because a browser response was lost.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,24 @@
+---
+title: "Facilities, catalog and team setup"
+description: "Maintain the policies and reference data used by operational screens."
+---
+
+Maintain the policies and reference data used by operational screens.
+
+**Open:** `/dashboard/platform/settings` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review rules, terms, bank instructions and email settings.
+2. Use Facilities for addresses, hours and dock capacity.
+3. Use Catalog for categories, grades, accepted items and fees.
+4. Use Team and roles to assign the smallest required capabilities.
+5. Review Payment providers with finance.
+
+## Check the result
+
+Changing descriptive rules does not prove that a provider or external certification is operational. Verify the affected customer journey after each configuration change.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

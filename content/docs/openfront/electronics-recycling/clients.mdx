@@ -1,0 +1,23 @@
+---
+title: "Client organizations and sites"
+description: "Keep client ownership and collection sites accurate."
+---
+
+Keep client ownership and collection sites accurate.
+
+**Open:** `/dashboard/platform/clients` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the organization before creating another.
+2. Review the site, access constraints and contacts.
+3. Assign client users to the correct organization.
+4. Open linked jobs and invoices to perform operational work.
+
+## Check the result
+
+Client organization ownership governs portal access. A matching email alone should not be used to share another client’s data.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

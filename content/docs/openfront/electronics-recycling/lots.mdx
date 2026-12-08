@@ -1,0 +1,23 @@
+---
+title: "Lots, bids and awards"
+description: "Operate the resale lot from manifest to buyer award."
+---
+
+Operate the resale lot from manifest to buyer award.
+
+**Open:** `/dashboard/platform/lots` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open a lot and review its manifest, format and bid basis.
+2. Check the eligible buyer bids and the lot status.
+3. Use the award controls with the intended buyer and amount.
+4. Review the resulting order and invoice before arranging release.
+
+## Check the result
+
+An award is not payment or physical release. Preserve the order and invoice handoff to finance and the dock.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,25 @@
+---
+title: "Self-hosting and deployment"
+description: "Run the current application with durable database and file storage."
+---
+
+Use the repository's Node engine, lockfile and PostgreSQL. Configure `DATABASE_URL` and `SESSION_SECRET` through private hosting variables. Inspect `package.json` before running the build: Keystone-based builds may deploy committed migrations.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+Back up the database before applying migrations. Do not run onboarding or activity seed scripts over a working operation without reviewing their effects. Keep uploaded manifests, evidence photos, tool reports and generated documents durable alongside the database. Review `features/keystone` storage configuration and the file download route for the intended access boundary.
+
+## Payments and communication
+
+Configure only providers supported by `features/integrations/payment` and the payment-provider screen. Keep API credentials on the server, configure the actual signed webhook route present in `app/api`, and verify transfer instructions independently. A queued message or accepted provider request is not proof of delivery or cleared funds.
+
+## After release
+
+Check sign-in as ordinary staff, a client job, a buyer order and protected file access. Retain the identifiers of the transactions you actually exercised. Source inspection and a successful build do not prove external destruction, shipment receipt or live financial settlement.
+
+Source: `package.json`, `features/keystone/index.ts`, `app/api`, `features/platform/settings`.

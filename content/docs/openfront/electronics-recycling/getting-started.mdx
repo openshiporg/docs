@@ -1,0 +1,18 @@
+---
+title: "Getting started"
+description: "Set up facilities, catalogues, roles and payment instructions before accepting work."
+---
+
+1. Deploy the application with PostgreSQL and a private session secret. Read [deployment](/docs/openfront/electronics-recycling/deployment) before running build scripts.
+2. Create the first administrator through `/dashboard/init`, then open `/dashboard/platform/onboarding` with onboarding authority.
+3. Review Store settings: identity, customer rules, terms and bank instructions.
+4. Add facilities with real addresses, opening hours and dock capacity.
+5. Review material categories, cosmetic and functional grades, accepted items and fees in Catalog.
+6. Assign separate staff capabilities for collection, receiving, asset audit, sanitisation, verification, certificates, awards and finance.
+7. Configure payment providers, then inspect both the client and buyer storefront journeys.
+
+## Opening checklist
+
+Run a complete pickup-to-receipt workflow and a buyer order through actual staff review. Confirm that client links and certificate verification use the intended domain. Do not treat imported manifests, requested pickups or submitted transfers as completed work or received money.
+
+Source: `features/platform/lib/navigation.ts`, `features/platform/settings/screens`, `features/keystone/access.ts`.

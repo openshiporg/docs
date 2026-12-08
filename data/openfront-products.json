@@ -377,5 +377,14 @@
     "color": "#0f766e",
     "href": "/docs/openfront/biogas",
     "sourceUrl": "https://github.com/openshiporg/openfront-biogas"
+  },
+  {
+    "id": "electronics-recycling",
+    "repository": "openfront-electronics-recycling",
+    "name": "Electronics Recycling",
+    "description": "Electronics collection, asset audit, sanitisation evidence, resale lots, certificates and settlements.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/electronics-recycling",
+    "sourceUrl": "https://github.com/openshiporg/openfront-electronics-recycling"
   }
 ]

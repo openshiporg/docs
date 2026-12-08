@@ -1,0 +1,23 @@
+---
+title: "Custody log"
+description: "Review the recorded handoffs and movements."
+---
+
+Review the recorded handoffs and movements.
+
+**Open:** `/dashboard/platform/custody` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the job, container or asset.
+2. Read the dated custody events, actor, signer and location.
+3. Compare discrepancies against receiving and outbound evidence.
+4. Resolve operational discrepancies in the responsible workflow.
+
+## Check the result
+
+A custody entry records a stated handoff. Preserve original evidence instead of overwriting history to hide a mismatch.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

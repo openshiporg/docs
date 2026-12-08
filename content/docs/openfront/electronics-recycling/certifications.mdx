@@ -1,0 +1,23 @@
+---
+title: "Company certifications"
+description: "Maintain evidence of the business\u2019s own credentials."
+---
+
+Maintain evidence of the business’s own credentials.
+
+**Open:** `/dashboard/platform/certifications` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Certifications.
+2. Review issuer, validity and the stored document.
+3. Attach the actual current certificate.
+4. Review what the public certification query exposes.
+
+## Check the result
+
+Storing an R2, e-Stewards or ISO document is not a claim that the software or every operation is certified.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (workspace screens), features/keystone/mutations/operations.ts` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
