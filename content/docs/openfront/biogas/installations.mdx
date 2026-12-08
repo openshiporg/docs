@@ -1,0 +1,23 @@
+---
+title: "Installation preparation"
+description: "Make site preparation and installation readiness visible to dispatch."
+---
+
+Make site preparation and installation readiness visible to dispatch.
+
+**Open:** `/dashboard/platform/installations` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the installation and review its linked order.
+2. Mark preparation items Done, or Waive with a reason.
+3. Use Mark ready when required tasks are complete; if overriding open tasks, document why.
+4. Pick a date and crew under Visits to book the install.
+
+## Check the result
+
+Putting an installation on hold removes booked visits from the schedule. Resume explicitly when ready. Cancelling the installation does not cancel the order.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/installations/screens/InstallationPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,25 @@
+---
+title: "Openfront Biogas"
+description: "Sell, install and maintain biodigesters, with field visits and payment plans."
+---
+
+Openfront Biogas runs a company selling and servicing household, farm and institutional biodigesters. Sales staff qualify an enquiry and size a system; dispatch books surveys and installations; technicians commission equipment; finance verifies payments and follows instalments; service staff support the installed base.
+
+[Source repository](https://github.com/openshiporg/openfront-biogas). One company runs per deployment, with branches and service areas. Branches are not independent tenants.
+
+## Start with your job
+
+| Your work | Guide |
+|---|---|
+| Respond to an enquiry | [Leads](/docs/openfront/biogas/leads) |
+| Price and agree an installation | [Quotes](/docs/openfront/biogas/quotes) |
+| Dispatch the crew | [Schedule](/docs/openfront/biogas/schedule) |
+| Work on site | [Field visits](/docs/openfront/biogas/field-visits) |
+| Confirm money received | [Payments](/docs/openfront/biogas/payments) |
+| Resolve an equipment problem | [Tickets](/docs/openfront/biogas/tickets) |
+
+## Business lifecycle
+
+Enquiry → sizing and survey → option quote → acceptance and deposit → site preparation → installation → commissioning and training → readings, warranties and service. Parts can also be ordered through the shop without an installation quote when the catalogue allows it.
+
+The architecture is Next.js, Keystone, Prisma and PostgreSQL. Named GraphQL commands enforce business transitions; the existence of a record is not proof of receipt of money or completion of field work. Begin with [setup](/docs/openfront/biogas/getting-started), then use the task guides during daily work.

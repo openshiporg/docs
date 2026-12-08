@@ -1,0 +1,23 @@
+---
+title: "Size a system"
+description: "Estimate system suitability from feedstock and household or site demand."
+---
+
+Estimate system suitability from feedstock and household or site demand.
+
+**Open:** `/dashboard/platform/leads` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the lead detail and find Sizing.
+2. Enter the available feedstock and demand in the sizing form.
+3. Review gas estimate, cooking hours, recommended product and payback when available.
+4. Use the assessment alongside a site survey before committing installation terms.
+
+## Check the result
+
+Sizing is an estimate, not a sensor measurement or a guarantee of savings. Existing assessments remain visible on the lead.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/leads/components/LeadTools.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

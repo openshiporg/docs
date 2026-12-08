@@ -1,0 +1,18 @@
+---
+title: "Data model and ownership"
+description: "Understand the records behind the sales-to-service lifecycle."
+---
+
+The schema registry is `features/keystone/models/index.ts`. One company operates a deployment, with branch and service-area records.
+
+| Area | Records |
+|---|---|
+| Sales | Customer, CustomerContact, Site, SizingAssessment, Lead, LeadActivity, Quote, QuoteOption, QuoteLine, QuotePlanOffer |
+| Catalogue | ProductCategory, Product, DigesterSpec, KitComponent, Supplier |
+| Stock | StockLocation, StockLevel, StockMovement, SerializedUnit, PurchaseOrder, PurchaseOrderLine |
+| Money | Order, OrderLine, PaymentSession, Payment, PaymentAllocation, Refund, PaymentPlan, Installment, Invoice |
+| Field work | Visit, VisitSlotUsage, TechnicianTimeOff, SiteSurvey, Installation, SitePrepTask, ChecklistTemplate, TrainingRecord, PartUsage |
+| Installed base | InstalledSystem, WarrantyCoverage, SystemReading, ServiceTicket, TicketEvent, ServicePlanSubscription |
+| Control | User, Role, CommandReceipt, AuditEvent, WebhookEndpoint, WebhookEvent |
+
+Money uses integer minor units with currency. Do not confuse `PaymentPlan` (order finance) with a `ServicePlanSubscription` (maintenance). Field visit, installation and order states are separate: each has its own evidence and transition authority.

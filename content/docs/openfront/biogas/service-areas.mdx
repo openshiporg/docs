@@ -1,0 +1,23 @@
+---
+title: "Branches and service areas"
+description: "Define where the business delivers and installs."
+---
+
+Define where the business delivers and installs.
+
+**Open:** `/dashboard/platform/settings/areas` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Add or review the branch name, code, address and contact.
+2. Create the service area, connect its branch and enter country, region and postcode coverage.
+3. Set delivery and installation surcharges.
+4. Enable the area and check an address from the lead or storefront.
+
+## Check the result
+
+No active matching area means out of coverage. Postcodes are entered as a JSON list; the editor describes prefix support.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/settings/screens/AreasSettingsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

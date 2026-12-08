@@ -1,0 +1,23 @@
+---
+title: "Catalogue"
+description: "Maintain products, specifications, kit contents and selling prices."
+---
+
+Maintain products, specifications, kit contents and selling prices.
+
+**Open:** `/dashboard/platform/catalogue` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Catalogue and select the product.
+2. Review its product type, published state, price and specifications.
+3. Keep kit components and compatible parts aligned with what the business supplies.
+4. Check the customer product page after publishing.
+
+## Check the result
+
+Products that require a survey are refused by the ordinary cart path and should be handled through a quote request.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/catalogue/screens/ProductPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

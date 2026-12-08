@@ -1,0 +1,20 @@
+---
+title: "GraphQL workflow reference"
+description: "Locate the supported read and write boundaries."
+---
+
+The endpoint is `/api/graphql`. Read `features/keystone/mutations/staff.ts` and `docs/storefront-operations.md` for current argument shapes.
+
+| Task | Operations |
+|---|---|
+| Enquiry | `sizeSystem`, `submitQuoteRequest`, `bookSurveyVisit` |
+| Quote | `getQuoteByCode`, `acceptQuote`, `declineQuote`, `staffAcceptQuote` |
+| Shop | `activeCart`, `addToCart`, `updateCartLineQuantity`, `setCartFulfilment`, `completeCart` |
+| Payment | `getPaymentSession`, `initiatePaymentSession`, `completePaymentSession`, `submitOfflinePayment` |
+| Finance | `verifyOfflinePayment`, `rejectOfflinePayment`, `refundPayment` |
+| Field collection | `collectOnSite` |
+| Customer account | `registerCustomer` and authenticated `my*` queries |
+
+Keyed commands accept stable intent keys, 8–200 characters using letters, digits, dot, underscore, colon or hyphen. Reuse a key only for the same request. Staff transitions often require the current record version; refresh on `STALE_STATE` rather than guessing it.
+
+Guests use record public codes. Customer-owned queries require sign-in. Handle `NOT_AUTHORIZED`, `INVALID_TRANSITION`, `OUT_OF_AREA`, `OUT_OF_STOCK`, `CAPACITY_FULL`, `EXPIRED` and provider errors as distinct outcomes. Never infer payment capture from a successful HTTP response alone.

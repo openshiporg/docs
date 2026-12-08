@@ -1,0 +1,23 @@
+---
+title: "Service-plan subscriptions"
+description: "Sell, renew and cancel maintenance subscriptions."
+---
+
+Sell, renew and cancel maintenance subscriptions.
+
+**Open:** `/dashboard/platform/service-plans` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Service plans and find the system or subscriber.
+2. Review the offered plan before selling or renewing it.
+3. Follow the subscription status and payment link rather than assuming enrolment means paid.
+4. Cancel using the subscription action when service ends.
+
+## Check the result
+
+Maintenance subscriptions are distinct from the instalment plan used to finance an equipment order.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/service-plans/screens/ServicePlansPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

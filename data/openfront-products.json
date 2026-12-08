@@ -368,5 +368,14 @@
     "href": "/docs/openfront/tutor",
     "sourceUrl": "https://github.com/openshiporg/openfront-tutor",
     "catalogUrl": null
+  },
+  {
+    "id": "biogas",
+    "repository": "openfront-biogas",
+    "name": "Biogas",
+    "description": "Biodigester enquiries, sizing, quotes, installations, field work, service and payments.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/biogas",
+    "sourceUrl": "https://github.com/openshiporg/openfront-biogas"
   }
 ]

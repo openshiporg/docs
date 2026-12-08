@@ -1,0 +1,18 @@
+---
+title: "Integrations and operational boundaries"
+description: "Understand what is automatic and what staff must verify."
+---
+
+## Payments
+
+Stripe is the card adapter. Cash, mobile money and bank transfers use recorded references and finance review. `STRIPE_WEBHOOK_SECRET` protects `/api/payments/stripe/webhook`; uncertain results need provider read-back.
+
+## Communication
+
+Contact buttons open Call, SMS, WhatsApp or Email. Staff separately log contact and sharing. These are not a promise of automated campaign delivery. External events are represented by webhook endpoint/event models; inspect settings and delivery evidence before relying on an external consumer.
+
+## Files
+
+Visit photos, business attachments and resources use the current storage implementation. Retain them durably and review their audience. A visible upload control alone does not establish private access or long-term retention.
+
+Source: `features/integrations/payment`, `features/platform/settings/screens/WebhooksSettingsPage.tsx`, `features/keystone/models/platform.ts`.

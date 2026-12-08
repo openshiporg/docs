@@ -1,0 +1,31 @@
+---
+title: "Self-hosting and deployment"
+description: "Deploy the current Next.js and Keystone application safely."
+---
+
+## Runtime
+
+Use Node.js 20 or later, PostgreSQL and the repository lockfile. Set `DATABASE_URL` and a private `SESSION_SECRET` in the hosting service, not in source control. Configure the public frontend URL used for customer links.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+**The build script also runs migrations.** Check the database target and back it up before building against a business database. `migrate` deploys committed migrations; do not use schema push to replace migration history. Schema development and migration generation belong in an isolated database, not the live business.
+
+## Durable evidence
+
+Uploads under `public/images` and `public/files` need persistent storage, or a configured object-storage implementation. An ephemeral filesystem cannot retain visit evidence after replacement of the app instance. Review attachment audiences before exposing files.
+
+## Card processing
+
+Configure the Stripe credentials expected by `features/integrations/payment/stripe.ts` and `STRIPE_WEBHOOK_SECRET`. Stripe sends signed events to `/api/payments/stripe/webhook`. Keep secrets server-side. Finance uses Payments → Read card outcomes for uncertain results; do not capture another payment merely because the browser disconnected.
+
+## Release check
+
+Confirm dashboard sign-in, a public catalogue page and a customer record link. Exercise the full customer/staff lifecycle on the deployed application and retain the record identifiers privately. Back up PostgreSQL and uploaded files together; a database-only backup does not restore attachments.
+
+Source: `package.json`, `README.md`, `features/integrations/payment`, `app/api/payments`.

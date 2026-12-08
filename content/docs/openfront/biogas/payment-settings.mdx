@@ -1,0 +1,23 @@
+---
+title: "Payment-method setup"
+description: "Publish accurate customer instructions and enable configured methods."
+---
+
+Publish accurate customer instructions and enable configured methods.
+
+**Open:** `/dashboard/platform/settings/payments` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review mobile money, bank transfer, cash and Stripe entries.
+2. Set the label, ordering and actual account/till/reference instructions.
+3. Enable only the methods the business can receive and reconcile.
+4. For Stripe, have the hosting operator configure the required server keys and signed webhook.
+
+## Check the result
+
+The settings page reports card-key readiness. Reference methods require staff verification; enabling a label does not connect a mobile-money API.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/settings/screens/PaymentsSettingsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

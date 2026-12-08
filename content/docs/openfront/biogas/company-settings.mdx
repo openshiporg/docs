@@ -1,0 +1,23 @@
+---
+title: "Company and policy settings"
+description: "Set the identity, tax and operating policies used by customer workflows."
+---
+
+Set the identity, tax and operating policies used by customer workflows.
+
+**Open:** `/dashboard/platform/settings` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Confirm company name, currency and time zone before accepting orders.
+2. Review tax and visit/quote policies in the company forms.
+3. Set instalment grace days, default timing and early-payoff fee policy.
+4. Save each form and review the customer-facing result.
+
+## Check the result
+
+Time zone affects visit-day rules and due dates. Do not change money or policy settings casually after terms have been accepted.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/settings/screens/CompanySettingsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

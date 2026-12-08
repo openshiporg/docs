@@ -1,0 +1,23 @@
+---
+title: "Verify payments and issue refunds"
+description: "Confirm references against actual money received and resolve uncertain card outcomes."
+---
+
+Confirm references against actual money received and resolve uncertain card outcomes.
+
+**Open:** `/dashboard/platform/payments` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open To verify and match each reference, method, amount and payer against your statement.
+2. Verify the matching payment, or Reject with the customer-visible reason.
+3. Use Received to inspect receipts and balances.
+4. Open Refund for an eligible payment, enter the amount and reason; non-card refunds also require the reference of the payout already sent.
+
+## Check the result
+
+Submitted is not received. Read card outcomes is the recovery queue for unknown card results. Refund access is separate from verification access.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/payments/screens/PaymentsPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

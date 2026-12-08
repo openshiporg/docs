@@ -1,0 +1,23 @@
+---
+title: "Leads"
+description: "Qualify enquiries, record contact and move a suitable customer toward a survey or quote."
+---
+
+Qualify enquiries, record contact and move a suitable customer toward a survey or quote.
+
+**Open:** `/dashboard/platform/leads` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open a lead and check contact preference, site details and interest.
+2. Use Call, WhatsApp, SMS or Email to contact the customer; then use Log contact to record what was said.
+3. Use Mark contacted, assign an agent, and check service coverage.
+4. Build a quote or Book a survey. Use Mark lost or Not a fit with the reason if the lead cannot proceed.
+
+## Check the result
+
+Contact links open the communication channel; logging the contact is a separate action. A lost lead can be reopened. Late first contact is flagged.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/leads/screens/LeadPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

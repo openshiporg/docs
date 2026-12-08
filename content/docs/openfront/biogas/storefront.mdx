@@ -1,0 +1,22 @@
+---
+title: "Customer storefront"
+description: "Follow the public enquiry, quote, shop and support journeys."
+---
+
+## Enquiry and installation
+
+Customers browse `/systems` and `/systems/[slug]`, estimate suitability at `/calculator`, then submit `/get-a-quote`. A quote request records contact and site information and can include a survey slot. A served address and available slot are required for booking.
+
+The customer opens `/quote/[code]`, reviews options and payment terms, signs acceptance and follows the generated pay link. `/order/[code]` shows order and installation preparation. `/visit/[code]` allows eligible visit changes before the configured cutoff.
+
+## Parts and payment
+
+The shop uses `/shop`, `/shop/p/[slug]`, `/cart` and `/checkout`. Products needing a survey cannot be added through ordinary checkout. Delivery is checked against service areas; pickup uses a branch.
+
+At `/pay/[code]`, card availability depends on configured Stripe credentials. Mobile-money and bank-transfer references remain awaiting verification until finance checks them. Cash is staff-only.
+
+## Account and support
+
+Customers register at `/register` and sign in at `/sign-in`. Account pages cover orders, payments, systems, profile and support. Linking an existing customer requires proof through one of that customer's quote, order, visit or system codes. Keep these record links private.
+
+Source: `app/(storefront)`, `features/storefront`, `features/keystone/mutations/storefront.ts`.

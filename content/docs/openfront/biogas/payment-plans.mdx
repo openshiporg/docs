@@ -1,0 +1,23 @@
+---
+title: "Instalments and arrears"
+description: "Follow due balances, create payment links and make reviewed plan changes."
+---
+
+Follow due balances, create payment links and make reviewed plan changes.
+
+**Open:** `/dashboard/platform/plans` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open a payment plan and review total, paid, left to pay and due dates.
+2. Use Pay link for an open instalment or Make payoff link for the remaining plan.
+3. If authorized, reschedule open instalments with a reason.
+4. Waive only when the business intends to reduce the order total by the unpaid amount.
+
+## Check the result
+
+Overdue/default status is derived from dates and company grace settings. Early payoff can waive unearned plan fees when the company policy allows it.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/plans/screens/PlanPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

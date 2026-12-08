@@ -1,0 +1,24 @@
+---
+title: "Quotes and acceptance"
+description: "Build option quotes, review discounts, share an offer and record acceptance."
+---
+
+Build option quotes, review discounts, share an offer and record acceptance.
+
+**Open:** `/dashboard/platform/quotes` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Create a quote from the lead or service ticket.
+2. Add the product and charge lines and the payment-plan offers belonging to each option.
+3. Resolve discount approval if the quote is pending approval, then use Mark sent.
+4. Share the customer link and log that it was shared.
+5. Let the customer accept online, or record the signed name and selected option under Accept for the customer.
+
+## Check the result
+
+An expired or superseded quote cannot be accepted. Issue a new version instead of editing the customer’s accepted terms. Acceptance creates the linked order and deposit or full-payment link.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/quotes/screens/QuotePage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

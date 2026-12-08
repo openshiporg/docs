@@ -1,0 +1,20 @@
+---
+title: "Getting started"
+description: "Prepare the business before taking enquiries and money."
+---
+
+## Configure the business
+
+1. Have the deployment operator configure PostgreSQL and a private session secret, apply the committed migrations, and start the application. See [deployment](/docs/openfront/biogas/deployment).
+2. Create the first operator through `/dashboard/init` and complete dashboard onboarding. Do not rerun activity seeding on a working business database.
+3. Open Settings. Confirm the company identity, currency, time zone, tax and customer policies.
+4. Add branches and service areas, including postcode coverage and fees. Without a matching active service area, an address is outside coverage.
+5. Review Catalogue, stock locations and actual quantities. Receiving a purchase order is the stock-in workflow.
+6. Configure payment-method instructions and finance access. Mobile money and bank transfers are references staff verify, not automatically settled integrations.
+7. Set up technicians and checklists, then check availability in Schedule.
+
+## Before opening
+
+Walk an enquiry through a survey, quote, acceptance, payment verification and installation with your own authorized staff. Confirm the customer-facing links use your public domain. Configure card processing only when its server credentials and signed webhook are in place. A successful build alone does not establish that a payment or installation has been completed.
+
+Source: `README.md`, `features/keystone/seed`, and `features/platform/settings/screens`.

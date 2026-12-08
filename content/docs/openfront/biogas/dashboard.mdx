@@ -1,0 +1,22 @@
+---
+title: "Today"
+description: "Start the day with visits, late enquiries, service targets and money awaiting review."
+---
+
+Start the day with visits, late enquiries, service targets and money awaiting review.
+
+**Open:** `/dashboard/platform/home` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Today at the beginning of the shift.
+2. Open each overdue lead or ticket rather than relying on the summary alone.
+3. Send submitted payment references to finance and overdue instalments to the responsible collector.
+
+## Check the result
+
+A summary is a work queue, not evidence that the underlying action has been completed.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/home/screens/HomePage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

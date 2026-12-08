@@ -1,0 +1,18 @@
+---
+title: "Build a custom storefront"
+description: "Preserve customer ownership, payment evidence and public-code workflows."
+---
+
+A replacement storefront should reproduce the supported journeys, not expose internal Keystone lists. Start with `features/storefront`, `app/(storefront)` and `docs/storefront-operations.md` in the Biogas repository.
+
+## Required boundaries
+
+- Use public catalogue queries for published products and `storefrontInfo` for company policies and payment capabilities.
+- Keep the guest cart cookie or supported cart-token header; do not share one cart across customers.
+- Use `submitQuoteRequest`, `acceptQuote`, `completeCart` and the payment-session operations instead of raw writes.
+- Retain the same idempotency key for a retry of the same intent. A changed input under an old key is rejected.
+- Keep `my*` queries behind the customer's authenticated session. A public code is record-specific access, not an unrestricted customer ID.
+
+## Design interview
+
+Agree the catalogue presentation, enquiry steps, quote-option comparison, instalment explanation and support contact with the business. Preserve service-area failures, unavailable slots, submitted-reference states, expired quotes and unknown card outcomes. Never replace those states with a success screen.

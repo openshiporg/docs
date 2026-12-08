@@ -1,0 +1,23 @@
+---
+title: "Commission and hand over"
+description: "Finish an install with commissioning evidence and customer training."
+---
+
+Finish an install with commissioning evidence and customer training.
+
+**Open:** `/dashboard/platform/field` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the install or commissioning visit.
+2. Check in, complete the relevant checklist and confirm the equipment serial.
+3. Record the training and handover details in Finish: commission and hand over.
+4. Review the linked system after completion.
+
+## Check the result
+
+The commissioning controls appear only for eligible installation/commissioning visits that have not already been commissioned. Do not mark the system active merely to bypass missing field evidence.
+
+## Source boundary
+
+This workflow is implemented in `features/platform/field/screens/FieldVisitPage.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.
