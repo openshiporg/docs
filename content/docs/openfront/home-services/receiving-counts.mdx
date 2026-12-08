@@ -1,0 +1,24 @@
+---
+title: "Receive stock and count a location"
+description: "Keep purchase receipt and actual stock-count evidence separate."
+---
+
+Keep purchase receipt and actual stock-count evidence separate.
+
+**Open:** `/dashboard/platform/receiving` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the purchase order and destination location.
+2. Receive only the quantities actually delivered.
+3. Open `/dashboard/platform/counts` for the intended location’s count.
+4. Count physical stock and post the supported difference.
+5. Review warehouse/truck movements afterward.
+
+## Check the result
+
+Receiving wraps PurchaseOrdersPage with its receiving mode; Counts has its own existing route. Neither action proves a supplier invoice has been paid.
+
+## Source boundary
+
+This workflow is implemented in `app/dashboard/(admin)/platform/receiving/page.tsx; app/dashboard/(admin)/platform/counts/page.tsx; features/platform/operations/screens/pages.tsx` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

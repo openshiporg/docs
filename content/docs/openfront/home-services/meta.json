@@ -23,6 +23,8 @@
     "admin",
     "roles-permissions",
     "external-dashboard",
+    "receiving-counts",
+    "daily-handoffs",
     "---Storefront---",
     "storefront",
     "external-storefront",
