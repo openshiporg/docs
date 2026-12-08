@@ -1,0 +1,23 @@
+---
+title: "Ticket compliance checklist"
+description: "Resolve the requirements shown for this seller, material and yard."
+---
+
+Resolve the requirements shown for this seller, material and yard.
+
+**Open:** `/dashboard/platform/scale-house` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Read the missing-item checklist.
+2. Capture required ID, seller/material photos, plate, signature or thumbprint as requested.
+3. Review ownership evidence and do-not-buy matches.
+4. Have an authorized compliance operator resolve restrictions before completion.
+
+## Check the result
+
+Requirements come from the rules profile and material restrictions. Do not edit the ticket status to bypass a checklist or police hold.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

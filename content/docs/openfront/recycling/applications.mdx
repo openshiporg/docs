@@ -1,0 +1,24 @@
+---
+title: "Account applications"
+description: "Review commercial, buyer and nonprofit applicants."
+---
+
+Review commercial, buyer and nonprofit applicants.
+
+**Open:** `/dashboard/platform/accounts/applications` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the application queue.
+2. Review the business identity and requested account kind.
+3. Review required documents, including nonprofit identification where applicable.
+4. Approve or reject with authorized account access.
+5. Check the resulting account and contact link.
+
+## Check the result
+
+An application is not an active commercial account until approved. Keep the applicant’s ownership separate from unrelated accounts.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

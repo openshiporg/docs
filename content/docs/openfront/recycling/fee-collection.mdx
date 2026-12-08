@@ -1,0 +1,23 @@
+---
+title: "Collect fee tickets"
+description: "Receive money when the ticket charges the customer."
+---
+
+Receive money when the ticket charges the customer.
+
+**Open:** `/dashboard/platform/cashier?tab=collect` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open Collect.
+2. Find the open or partially paid fee-ticket invoice.
+3. Record actual supported payment, using the drawer for cash or the reference for other methods.
+4. Check the remaining balance.
+
+## Check the result
+
+Seller payouts and customer fee collection are opposite money directions. The collection queue gives cashiers the scoped view they need without unrestricted invoice-list access.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

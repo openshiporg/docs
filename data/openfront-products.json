@@ -386,5 +386,14 @@
     "color": "#0f766e",
     "href": "/docs/openfront/electronics-recycling",
     "sourceUrl": "https://github.com/openshiporg/openfront-electronics-recycling"
+  },
+  {
+    "id": "recycling",
+    "repository": "openfront-recycling",
+    "name": "Recycling",
+    "description": "Scrap-yard weighing, rules, pricing, seller payouts, drawers and commercial accounts.",
+    "color": "#0f766e",
+    "href": "/docs/openfront/recycling",
+    "sourceUrl": "https://github.com/openshiporg/openfront-recycling"
   }
 ]

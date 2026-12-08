@@ -1,0 +1,10 @@
+---
+title: "Build a custom staff dashboard"
+description: "Preserve the six existing workspaces and command-enforced yard scope."
+---
+
+Read `features/platform/lib/navigation.ts`, the scale-house and cashier components, `features/keystone/commands/staff-boards.ts` and the command runner. Current dedicated navigation is Scale house, Cashier, Pricing, Materials, Sellers and Accounts.
+
+Interview operators about the arrival queue, scale input, missing-evidence display, payout methods, drawer count and account finance handoff. Preserve yard assignment and capability checks on the server. Use `scaleHouseBoard`, `payoutQueue`, `drawerState`, `priceBoardGrid` and `collectQueue` instead of unrestricted list reads where the current dashboard uses scoped projections.
+
+Keep stable money-operation intents and serializable command behavior. Do not add a direct status setter to get around a hold, checklist or variance approval.

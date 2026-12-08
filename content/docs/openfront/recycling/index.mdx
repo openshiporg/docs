@@ -1,0 +1,24 @@
+---
+title: "Openfront Recycling"
+description: "Scale-house, seller payout and commercial-account operations for scrap yards."
+---
+
+Openfront Recycling is for scrap metal yards and recycling centres. It is distinct from [Electronics Recycling](/docs/openfront/electronics-recycling): the core workflow is weighed material, local purchasing rules and seller payment, not individual-device sanitisation.
+
+[Source repository](https://github.com/openshiporg/openfront-recycling).
+
+## Run the yard
+
+1. Select the correct yard and find the seller and vehicle.
+2. Open a ticket, capture weights, grade material and review the current price.
+3. Complete the compliance checklist before completing the ticket.
+4. Pay eligible sellers from the cashier queue, respecting holds and allowed methods.
+5. Reconcile the drawer and follow commercial-account settlements separately.
+
+Start with [Scale house](/docs/openfront/recycling/scale-house), [Cashier](/docs/openfront/recycling/cashier) and [Pricing](/docs/openfront/recycling/pricing).
+
+## Scope and ownership
+
+One business can operate several yards. Staff act only at assigned yards unless their owner authority allows all yards. Seller portals show the signed-in seller's records. Company portals require active account-contact membership. A driver contact does not receive finance access merely by belonging to the account.
+
+The architecture is Next.js, Keystone, Prisma and PostgreSQL. Named GraphQL commands enforce ticket, inventory, payout and account transitions. There are six dedicated platform workspaces today; other capabilities use their current command/API or generated-list surfaces, not invented dashboard screens.

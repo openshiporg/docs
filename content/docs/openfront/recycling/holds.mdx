@@ -1,0 +1,23 @@
+---
+title: "Payout and material holds"
+description: "Distinguish waiting funds from restricted physical material."
+---
+
+Distinguish waiting funds from restricted physical material.
+
+**Open:** `/dashboard/platform/scale-house` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Review the ticket hold reason and release time.
+2. Check whether the hold concerns payout, material or police restriction.
+3. Use the authorized release/correction workflow only when justified.
+4. Review the effective payout state again before paying.
+
+## Check the result
+
+Timed payout holds can become ready on read after release time. A police hold has no automatic release date. Do not promise that every hold will expire.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

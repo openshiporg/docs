@@ -1,0 +1,16 @@
+---
+title: "Containers and service requests"
+description: "ContainerType, Container, ServiceRequest and DispatchJob keep commercial service work separate from scale tickets."
+---
+
+ContainerType, Container, ServiceRequest and DispatchJob keep commercial service work separate from scale tickets.
+
+## Work with the current surface
+
+Use the account portal to request the supported service; staff process it through `features/keystone/commands` and the current generated-list surfaces. Review delivery, haul, rental, free-day and dry-run terms before acceptance. An assigned container is not proof of delivery.
+
+## Boundary
+
+Rental accrual depends on days beyond the configured free period or charged-through date. There is no dedicated Dispatch platform page in the current navigation.
+
+Source: `features/keystone/models/index.ts`, `features/keystone/commands`, `docs/STOREFRONT-OPERATIONS.md`.

@@ -1,0 +1,24 @@
+---
+title: "Cashier payout queue"
+description: "Pay eligible sellers with the allowed method and evidence."
+---
+
+Pay eligible sellers with the allowed method and evidence.
+
+**Open:** `/dashboard/platform/cashier` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Select the yard and open Payout queue.
+2. Distinguish Ready, Held and Returned records.
+3. Open a counted drawer before paying cash.
+4. Choose an allowed payout method and record its evidence.
+5. Review the payout result before paying another ticket.
+
+## Check the result
+
+Checks and transfers do not require a cash drawer. A hold may restrict methods or release timing; do not make a duplicate payout to work around it.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

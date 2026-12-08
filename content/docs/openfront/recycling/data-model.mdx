@@ -1,0 +1,20 @@
+---
+title: "Data model and ownership"
+description: "Understand the records and financial directions."
+---
+
+The schema registry is `features/keystone/models/index.ts`.
+
+| Area | Records |
+|---|---|
+| Business | BusinessSettings, Yard, YardClosure, Scale |
+| Catalog | MaterialCategory, Material, PriceList, PriceEntry |
+| People | Seller, IdentityDocument, Vehicle, Account, AccountContact, ServiceSite |
+| Scale | Visit, ScaleTicket, TicketLine, WeighEvent, TicketAttachment |
+| Cash | Payout, CashDrawer, CashDrawerSession, CashDrawerEvent |
+| Commercial finance | AccountCharge, Settlement, Invoice, InvoiceLine, Claim |
+| Stock and sales | InventoryBalance, InventoryMovement, InventoryUnit, ProcessingRun, YardTransfer, Listing, Offer, SalesOrder, Shipment |
+| Service | ContainerType, Container, ServiceRequest, Truck, DispatchJob |
+| Controls | RulesProfile, MaterialRestriction, HoldTag, DoNotBuyEntry, AuditEvent, CommandReceipt |
+
+Money is integer cents; weights and unit prices are decimal strings. A seller payout, fee-ticket collection and account settlement are not interchangeable. Customer reads prove seller ownership or active account-contact membership before returning records.

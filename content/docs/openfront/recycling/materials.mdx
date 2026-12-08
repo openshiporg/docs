@@ -1,0 +1,23 @@
+---
+title: "Materials and restrictions"
+description: "Describe accepted material and its preparation and rule requirements."
+---
+
+Describe accepted material and its preparation and rule requirements.
+
+**Open:** `/dashboard/platform/materials` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open the material or category.
+2. Review specification, unit, direction, public state and preparation tips.
+3. Review restrictions under the applicable rules profile.
+4. Check the public material page after a customer-facing change.
+
+## Check the result
+
+A public description is not a substitute for the enforced ticket rules. Fee materials use the charge-customer direction.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,10 @@
+---
+title: "Build a custom customer site"
+description: "Retain seller identity and account-contact ownership checks."
+---
+
+Begin with `features/storefront`, `app/(storefront)` and `docs/STOREFRONT-OPERATIONS.md`. Reproduce public price visibility, current yard rules, seller identity, visits and receipt proof, plus the active-account-contact boundary for commercial portals.
+
+Interview the business about yard selection, material units, fee explanation, identity capture and company-role navigation. Preserve closed-day, expired-ID, held-payout and unavailable-market states. Do not show a requested service as dispatched or a submitted payment as cleared.
+
+Use the existing storefront GraphQL commands. Do not expose private identity files through public asset URLs or grant dashboard access to customers to simplify queries.

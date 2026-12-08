@@ -1,0 +1,31 @@
+---
+title: "Self-hosting and deployment"
+description: "Deploy the scrap-yard application with durable private evidence storage."
+---
+
+Use Node.js 20 or later and PostgreSQL 14 or later. Set `DATABASE_URL` and a private `SESSION_SECRET` of at least 32 characters. Use the repository lockfile.
+
+```sh
+npm ci
+npm run migrate
+npm run build
+npm start
+```
+
+Review scripts before execution: `npm run dev` builds Keystone and deploys migrations before starting Next.js. Back up the target database before deploying schema changes. Never replace migration history with schema push.
+
+## Configuration
+
+- Stripe card collection uses `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
+- Email uses the `SMTP_*` settings documented in `README.md`.
+- Public links use `PUBLIC_BASE_URL` / `NEXT_PUBLIC_SITE_URL`.
+- Uploads use durable local storage through `UPLOAD_DIR`, or the configured S3-compatible storage variables.
+- Prisma pool size is controlled by `DATABASE_CONNECTION_LIMIT`.
+
+Identity images and account documents require private access. Keep uploaded files with the database backup and review signed-link expiry. Do not copy ID images into publicly served folders.
+
+## Release check
+
+Verify a real scale-house ticket, rule refusal, cashier payout and drawer reconciliation with ordinary staff permissions. Check account-contact isolation and private file access. Successful compilation alone does not establish hardware or payment connectivity.
+
+Source: `package.json`, `README.md`, `features/keystone`, `app/api`.

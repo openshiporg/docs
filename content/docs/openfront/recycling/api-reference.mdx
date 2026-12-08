@@ -1,0 +1,19 @@
+---
+title: "GraphQL workflow reference"
+description: "Locate the supported commands and scoped dashboard reads."
+---
+
+The endpoint is `/api/graphql`. Implementations live in `features/keystone/commands`; the command runner checks capability, yard scope, intent key and transaction/audit behavior.
+
+| Task | Operations |
+|---|---|
+| Public information | `publicBusiness`, `publicPriceBoard`, `publicMaterial`, `publicYardRules` |
+| Guest receipt | `lookupTicketReceipt` |
+| Seller | `registerCustomer`, `upsertMySellerProfile`, `submitMyIdentityDocument`, `createMyVisit`, `myTickets`, `myPayouts` |
+| Company | `myAccounts`, `accountOverview`, `accountTickets`, `accountInvoices`, `accountDocuments` |
+| Buyer | `marketListings`, `submitOffer`, `respondToOffer`, `accountSalesOrders`, `fileClaim` |
+| Staff boards | `scaleHouseBoard`, `payoutQueue`, `drawerState`, `priceBoardGrid`, `collectQueue` |
+| Cash | `openDrawerSession`, `moveDrawerCash`, `countDrawer`, `recountDrawer`, `approveDrawerClose`, `recordInvoicePayment` |
+| Setup | `runOnboarding`, `publishPrices` |
+
+Check current signatures before building a client. Keep intent keys stable for an unchanged retry. Treat `NOT_FOUND` for a foreign account as an access boundary, not a reason to request owner credentials.

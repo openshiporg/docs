@@ -1,0 +1,16 @@
+---
+title: "Market listings and offers"
+description: "The buyer market exposes listings under the business visibility policy."
+---
+
+The buyer market exposes listings under the business visibility policy.
+
+## Work with the current surface
+
+Use the supported listing/offer commands. `draftListing` makes the draft; `setListingStatus` opens it. Buyers use `submitOffer`, with `buyNow: true` for the asking-price immediate acceptance path. Review the resulting sales order.
+
+## Boundary
+
+There is no separate `buyNow` mutation. Market visibility can be buyers-only, public without prices or public.
+
+Source: `features/keystone/models/index.ts`, `features/keystone/commands`, `docs/STOREFRONT-OPERATIONS.md`.

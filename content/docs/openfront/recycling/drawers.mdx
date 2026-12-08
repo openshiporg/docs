@@ -1,0 +1,24 @@
+---
+title: "Cash drawers and close"
+description: "Keep physical cash and recorded cashier events aligned."
+---
+
+Keep physical cash and recorded cashier events aligned.
+
+**Open:** `/dashboard/platform/cashier?tab=drawers` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Open your drawer session and record the actual starting count.
+2. Record adds and drops when cash physically moves.
+3. Count at close and compare expected with counted.
+4. Recount or obtain variance approval when required.
+5. Review the closed result.
+
+## Check the result
+
+Drawer sessions belong to their operator. An expected balance is not a physical count, and a pending approval is not a completed close.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

@@ -1,0 +1,23 @@
+---
+title: "Commercial accounts"
+description: "Maintain company terms, contacts, sites and financial history."
+---
+
+Maintain company terms, contacts, sites and financial history.
+
+**Open:** `/dashboard/platform/accounts` in the staff dashboard. Use an account authorized for this area; visibility in navigation is not permission to change a record.
+
+## Daily task
+
+1. Find the account and confirm whether it is supplier, buyer or nonprofit.
+2. Review payment mode, terms and contacts.
+3. Open linked sites, tickets, charges, settlements and invoices.
+4. Use the supported account action for the business change.
+
+## Check the result
+
+An account-contact role and a staff role are different authorities. A driver should not receive billing access solely to arrange a pickup.
+
+## Source boundary
+
+This workflow is implemented in `features/platform (six dedicated workspaces), features/keystone/commands` in the product repository. Where the page offers a status action, use that action rather than changing the underlying status in a generic list. Refresh and review the current record before retrying an action refused because another staff member changed it.

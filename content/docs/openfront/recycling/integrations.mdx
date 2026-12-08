@@ -1,0 +1,12 @@
+---
+title: "Scales, payments and files"
+description: "Understand the implemented interfaces and manual evidence boundaries."
+---
+
+`POST /api/scale-readings` accepts scale readings with a per-scale key. Review the handler and the actual configured scale before claiming hardware connectivity. A floor-scale or manually entered weight is not proof of an automatic truck-scale feed.
+
+Stripe handles configured card collections. Cash, checks, transfers and recorded wire workflows depend on staff evidence and reconciliation. Email uses configured SMTP; reporting and accounting CSV exports do not automatically submit to an external system.
+
+Private ID images and account documents use the configured private storage path. On S3, account documents can return short-lived signed URLs. Durable storage and access review are required alongside PostgreSQL backups.
+
+Source: `app/api/scale-readings`, `features/integrations/payment`, `features/keystone/commands`, `README.md`.

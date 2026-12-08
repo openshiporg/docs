@@ -1,0 +1,16 @@
+---
+title: "Inventory and yard transfers"
+description: "InventoryBalance, InventoryMovement, InventoryUnit, ProcessingRun and YardTransfer record material at the yard."
+---
+
+InventoryBalance, InventoryMovement, InventoryUnit, ProcessingRun and YardTransfer record material at the yard.
+
+## Work with the current surface
+
+Review the actual material, yard and tagged units before using the supported processing, transfer or adjustment command in `features/keystone/commands`. Confirm the resulting movement history.
+
+## Boundary
+
+The current dedicated platform navigation has no Inventory workspace. Do not describe a warehouse dashboard that the app does not route.
+
+Source: `features/keystone/models/index.ts`, `features/keystone/commands`, `docs/STOREFRONT-OPERATIONS.md`.
